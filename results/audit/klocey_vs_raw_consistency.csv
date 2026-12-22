@@ -1,0 +1,5 @@
+release_ym,measure_id,n_raw_valid,n_klocey_valid,n_matched_both_valid,n_exact_match,pct_exact_match,max_abs_diff
+2019-10,OP_18b,4066,4066,4066,4066,100.0,0.0
+2019-10,OP_22,3769,3769,3769,3769,100.0,0.0
+2021-10,OP_18b,3944,3944,3944,3944,100.0,0.0
+2021-10,OP_22,2921,2921,2921,2921,100.0,0.0

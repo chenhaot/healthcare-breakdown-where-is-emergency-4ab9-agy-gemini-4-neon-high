@@ -1,0 +1,7 @@
+diagnostic,n,pct_of_classified
+Sustained Joint Deterioration (both worsened in E1 AND E2),685,19.79
+"Late-Onset Joint Deterioration (not joint in E1, joint in E2)",260,7.51
+"Strict Joint Surge & Full Recovery (both >= thresh at E1, both < thresh at E2)",128,3.7
+Strict Opposite-Sign Disagreement: OP-18b >= +15m AND OP-22 <= -1.0pp,165,4.77
+Strict Opposite-Sign Disagreement: OP-22 >= +1.0pp AND OP-18b <= -15m,27,0.78
+Total Indicator Disagreement (Throughput-Only + LWBS-Only),1258,36.35

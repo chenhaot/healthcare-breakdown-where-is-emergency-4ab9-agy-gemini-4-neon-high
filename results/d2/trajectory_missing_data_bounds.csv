@@ -1,0 +1,6 @@
+trajectory_group,n_observed_in_group,n_e0_cohort_total,n_unclassified_from_e0,complete_case_share_pct,manski_lower_bound_pct,manski_upper_bound_pct
+Persistent Joint Deterioration,945,3850,389,27.3,24.55,34.65
+Disagreement: Throughput-Only,965,3850,389,27.88,25.06,35.17
+Disagreement: LWBS-Only,293,3850,389,8.47,7.61,17.71
+Surge & Recovery,459,3850,389,13.26,11.92,22.03
+Stable / Improved,799,3850,389,23.09,20.75,30.86

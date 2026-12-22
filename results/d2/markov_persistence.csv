@@ -1,0 +1,7 @@
+measure,transition,n_hospitals,spearman_rho,pearson_r,p_value,top20_threshold_from,top20_threshold_to,prob_remain_top20_pct,lift_over_random_top20,top10_threshold_from,top10_threshold_to,prob_remain_top10_pct,lift_over_random_top10
+op18b,Pre (E0) -> Surge (E1),3461,0.886,0.8769,0.0,176.0,204.0,71.91,3.6,197.5,227.5,68.88,6.89
+op18b,Surge (E1) -> Post (E2),3461,0.9356,0.9327,0.0,204.0,205.5,76.68,3.83,227.5,230.5,75.71,7.57
+op18b,Pre (E0) -> Post (E2),3461,0.8515,0.8475,0.0,176.0,205.5,67.8,3.39,197.5,230.5,63.11,6.31
+op22,Pre (E0) -> Surge (E1),3461,0.675,0.575,0.0,2.0,4.0,46.92,2.35,3.0,5.0,42.27,4.23
+op22,Surge (E1) -> Post (E2),3461,0.806,0.6382,0.0,4.0,3.0,67.89,3.39,5.0,4.0,58.39,5.84
+op22,Pre (E0) -> Post (E2),3461,0.5907,0.4692,0.0,2.0,3.0,45.5,2.27,3.0,4.0,37.57,3.76

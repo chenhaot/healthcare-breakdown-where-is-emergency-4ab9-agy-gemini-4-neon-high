@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Empirical evaluation of non-causal and artifactual alternative explanations across $N = 3{,}461$ multi-era hospitals (and $N = 3{,}926$ hospitals reporting psychiatric throughput \opc).}
+\label{tab:alt_explanations}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrlll@{}}
+\toprule
+\textbf{Alternative Mechanism} & \textbf{Subgroup / Diagnostic Test} & $n$ & \textbf{Primary Metric} & \textbf{Secondary Metric} & \textbf{Interpretation} \\
+\midrule
+\multirow{3}{*}{\ed Volume Shift ($\ezero \to \etwo$)} & Volume Decreased ($<-10\%$) & 856 & \textbf{35.0\% \pjd} {\scriptsize (31.9--38.3)} & $+26.7\text{m}$, $+0.78\text{ pp}$ & \multirow{3}{*}{Rules out pure arrival overload} \\
+& Volume Stable ($-10\%$ to $+10\%$) & 1,521 & 27.4\% \pjd {\scriptsize (25.2--29.7)} & $+20.7\text{m}$, $+0.49\text{ pp}$ & \\
+& Volume Increased ($>+10\%$) & 1,084 & 21.0\% \pjd {\scriptsize (18.7--23.6)} & $+14.1\text{m}$, $+0.26\text{ pp}$ & \\
+\midrule
+\multirow{2}{*}{\cms \edv Tier Shift} & \edv Tier Downgraded & 310 & \textbf{41.0\% \pjd} {\scriptsize (35.6--46.5)} & $+30.5\text{m}$, $+0.94\text{ pp}$ & \multirow{2}{*}{Consistent w/ capacity contraction} \\
+& \edv Tier Unchanged / Upgraded & 3,151 & 25.8\% / 27.1\% \pjd & $+19.3\text{m}$ / $+17.5\text{m}$ & \\
+\midrule
+Psych.\ Case-Mix (\opc) & \twfe without vs.\ with \opc & 3,926 & $\hat{\beta}: 0.2597 \to 0.2572$ & $\hat{\beta}_{\text{18c}} = 0.0021$ ($p=0.007$) & $<1\%$ slope change \\
+\midrule
+\multirow{2}{*}{\rtm vs.\ Divergence} & \opb: $\text{corr}(\ezero, \Delta_{20})$ vs.\ Oldham & 3,461 & $r = +0.085$ vs.\ $+0.387$ & SD: $41.3 \to 51.5\text{ min}$ & True right-tail fan-out \\
+& \optwo: $\text{corr}(\ezero, \Delta_{20})$ vs.\ Oldham & 3,461 & $r = -0.300$ vs.\ $+0.317$ & SD: $1.51 \to 2.02\%$ & Partial \rtm + true fan-out \\
+\midrule
+\multirow{2}{*}{2019 \optwo Waiver} & Reported \cy 2019 \optwo & 2,722 & 2018 \optwo: $1.44\%$ & 19.0\% \cah, 37.9\% Low \edv & \multirow{2}{*}{Waivers slightly smaller/higher \lwbs} \\
+& Waived \cy 2019 \optwo & 966 & 2018 \optwo: $1.56\%$ & 23.6\% \cah, 44.9\% Low \edv & \\
+\midrule
+\multirow{2}{*}{$\etwo$ Attrition / Exit} & Exited \cms TEC File by $\etwo$ & 183 & $\ezero$ \optwo: $1.61\%$ & 27.9\% For-Profit, 66.1\% Low & \multirow{2}{*}{Bounded via Manski intervals} \\
+& Listed but Suppressed in $\etwo$ & 206 & $\ezero$ \optwo: $0.87\%$ & 69.4\% \cah, 85.4\% Low \edv & \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

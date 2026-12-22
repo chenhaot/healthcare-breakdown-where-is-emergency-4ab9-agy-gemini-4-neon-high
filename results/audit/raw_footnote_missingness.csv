@@ -1,0 +1,323 @@
+vintage_id,release_ym,measure_id,start_date,end_date,cell_status,footnote_code,footnote_text,n_hospitals,pct_of_measure_rows
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,reported_clean,NONE,None,3853,81.0
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,not_available_fn_5,5,Results are not available for this reporting period.,549,11.54
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,reported_with_fn_3,3,Results are based on a shorter time period than required.,213,4.48
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,11,0.23
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,5,0.11
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2019_10,2019-10,OP_18b,01/01/2018,12/31/2018,not_available_fn_7,7,No cases met the criteria for this measure.,1,0.02
+2019_10,2019-10,OP_22,01/01/2017,12/31/2017,reported_clean,NONE,None,3769,79.23
+2019_10,2019-10,OP_22,01/01/2017,12/31/2017,not_available_fn_5,5,Results are not available for this reporting period.,859,18.06
+2019_10,2019-10,OP_22,01/01/2017,12/31/2017,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,OP_22,01/01/2017,12/31/2017,not_available_fn_1,1,The number of cases/patients is too few to report.,6,0.13
+2019_10,2019-10,EDV,01/01/2017,12/31/2017,valid_categorical,NONE,None,3776,79.38
+2019_10,2019-10,EDV,01/01/2017,12/31/2017,unavailable_fn_5,5,Results are not available for this reporting period.,858,18.04
+2019_10,2019-10,EDV,01/01/2017,12/31/2017,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,reported_clean,NONE,None,2973,62.5
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,not_available_fn_1,1,The number of cases/patients is too few to report.,866,18.2
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,not_available_fn_5,5,Results are not available for this reporting period.,549,11.54
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,146,3.07
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,reported_with_fn_3,3,Results are based on a shorter time period than required.,61,1.28
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,22,0.46
+2019_10,2019-10,OP_18c,01/01/2018,12/31/2018,not_available_fn_7,7,No cases met the criteria for this measure.,17,0.36
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,reported_with_fn_2,2,Data submitted were based on a sample of cases/patients.,3193,67.12
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,reported_clean,NONE,None,647,13.6
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,not_available_fn_5,5,Results are not available for this reporting period.,461,9.69
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,reported_with_fn_3,3,Results are based on a shorter time period than required.,97,2.04
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"reported_with_fn_2, 3","2, 3",Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required.,79,1.66
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_2, 7","2, 7",Data submitted were based on a sample of cases/patients. | No cases met the criteria for this measure.,63,1.32
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,not_available_fn_7,7,No cases met the criteria for this measure.,36,0.76
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,17,0.36
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_1, 2","1, 2",The number of cases/patients is too few to report. | Data submitted were based on a sample of cases/patients.,13,0.27
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,not_available_fn_1,1,The number of cases/patients is too few to report.,12,0.25
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,10,0.21
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_1, 2, 3","1, 2, 3",The number of cases/patients is too few to report. | Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required.,5,0.11
+2019_10,2019-10,ED_1b,01/01/2018,12/31/2018,"not_available_fn_2, 3, 7","2, 3, 7",Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required. | No cases met the criteria for this measure.,1,0.02
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,reported_with_fn_2,2,Data submitted were based on a sample of cases/patients.,3189,67.04
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,reported_clean,NONE,None,642,13.5
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,not_available_fn_5,5,Results are not available for this reporting period.,461,9.69
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,123,2.59
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,reported_with_fn_3,3,Results are based on a shorter time period than required.,91,1.91
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"reported_with_fn_2, 3","2, 3",Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required.,77,1.62
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_2, 7","2, 7",Data submitted were based on a sample of cases/patients. | No cases met the criteria for this measure.,63,1.32
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,not_available_fn_7,7,No cases met the criteria for this measure.,41,0.86
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,20,0.42
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_1, 2","1, 2",The number of cases/patients is too few to report. | Data submitted were based on a sample of cases/patients.,17,0.36
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,13,0.27
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,not_available_fn_1,1,The number of cases/patients is too few to report.,12,0.25
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_1, 2, 3","1, 2, 3",The number of cases/patients is too few to report. | Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required.,5,0.11
+2019_10,2019-10,ED_2b,01/01/2018,12/31/2018,"not_available_fn_2, 3, 7","2, 3, 7",Data submitted were based on a sample of cases/patients. | Results are based on a shorter time period than required. | No cases met the criteria for this measure.,3,0.06
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,reported_clean,NONE,None,3766,79.82
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,not_available_fn_5,5,Results are not available for this reporting period.,620,13.14
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,reported_with_fn_3,3,Results are based on a shorter time period than required.,154,3.26
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,139,2.95
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,reported_with_fn_28,28,The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,19,0.4
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,"reported_with_fn_3, 28","3, 28",Results are based on a shorter time period than required. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,4,0.08
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,not_available_fn_1,1,The number of cases/patients is too few to report.,4,0.08
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,4,0.08
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,3,0.06
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,3,0.06
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,not_available_fn_7,7,No cases met the criteria for this measure.,1,0.02
+2021_10,2021-10,OP_18b,07/01/2020,12/31/2020,reported_with_fn_***,***,Unknown(***),1,0.02
+2021_10,2021-10,OP_22,01/01/2019,12/31/2019,reported_clean,NONE,None,2920,61.89
+2021_10,2021-10,OP_22,01/01/2019,12/31/2019,not_available_fn_5,5,Results are not available for this reporting period.,1655,35.08
+2021_10,2021-10,OP_22,01/01/2019,12/31/2019,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,139,2.95
+2021_10,2021-10,OP_22,01/01/2019,12/31/2019,not_available_fn_1,1,The number of cases/patients is too few to report.,3,0.06
+2021_10,2021-10,OP_22,01/01/2019,12/31/2019,reported_with_fn_3,3,Results are based on a shorter time period than required.,1,0.02
+2021_10,2021-10,EDV,01/01/2019,12/31/2019,valid_categorical,NONE,None,2924,61.98
+2021_10,2021-10,EDV,01/01/2019,12/31/2019,unavailable_fn_5,5,Results are not available for this reporting period.,1655,35.08
+2021_10,2021-10,EDV,01/01/2019,12/31/2019,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,139,2.95
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,not_available_fn_1,1,The number of cases/patients is too few to report.,2000,42.39
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,reported_clean,NONE,None,1707,36.18
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,not_available_fn_5,5,Results are not available for this reporting period.,655,13.88
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,139,2.95
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,128,2.71
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,not_available_fn_7,7,No cases met the criteria for this measure.,33,0.7
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,22,0.47
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,reported_with_fn_3,3,Results are based on a shorter time period than required.,10,0.21
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,reported_with_fn_28,28,The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,10,0.21
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"not_available_fn_1, 28","1, 28",The number of cases/patients is too few to report. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,9,0.19
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"not_available_fn_1, 3, 28","1, 3, 28",The number of cases/patients is too few to report. | Results are based on a shorter time period than required. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,3,0.06
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"not_available_fn_1, ***","1, ***",The number of cases/patients is too few to report. | Unknown(***),1,0.02
+2021_10,2021-10,OP_18c,07/01/2020,12/31/2020,"reported_with_fn_3, 28","3, 28",Results are based on a shorter time period than required. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,1,0.02
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,reported_clean,NONE,None,3846,81.97
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,not_available_fn_5,5,Results are not available for this reporting period.,480,10.23
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,reported_with_fn_3,3,Results are based on a shorter time period than required.,219,4.67
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,129,2.75
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,9,0.19
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,3,0.06
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,reported_with_fn_28,28,The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,3,0.06
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,1,0.02
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,not_available_fn_7,7,No cases met the criteria for this measure.,1,0.02
+2023_11,2023-11,OP_18b,01/01/2022,12/31/2022,"reported_with_fn_3, 28","3, 28",Results are based on a shorter time period than required. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,1,0.02
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,reported_clean,NONE,None,3684,78.52
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,not_available_fn_5,5,Results are not available for this reporting period.,843,17.97
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,129,2.75
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,reported_with_fn_28,28,The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,18,0.38
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,not_available_fn_7,7,No cases met the criteria for this measure.,13,0.28
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,3,0.06
+2023_11,2023-11,OP_22,01/01/2021,12/31/2021,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2023_11,2023-11,EDV,01/01/2021,12/31/2021,valid_categorical,NONE,None,3704,78.94
+2023_11,2023-11,EDV,01/01/2021,12/31/2021,unavailable_fn_5,5,Results are not available for this reporting period.,859,18.31
+2023_11,2023-11,EDV,01/01/2021,12/31/2021,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,129,2.75
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,reported_clean,NONE,None,3025,64.47
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,not_available_fn_1,1,The number of cases/patients is too few to report.,777,16.56
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,not_available_fn_5,5,Results are not available for this reporting period.,515,10.98
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,157,3.35
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,129,2.75
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,reported_with_fn_3,3,Results are based on a shorter time period than required.,56,1.19
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,16,0.34
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,not_available_fn_7,7,No cases met the criteria for this measure.,13,0.28
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,reported_with_fn_28,28,The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,3,0.06
+2023_11,2023-11,OP_18c,01/01/2022,12/31/2022,"reported_with_fn_3, 28","3, 28",Results are based on a shorter time period than required. | The results are based on the hospital or facility's data submissions. CMS approved the hospital or facility's Extraordinary Circumstances Exception request suggesting that results may be impacted.,1,0.02
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,reported_clean,NONE,None,3751,80.55
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,not_available_fn_5,5,Results are not available for this reporting period.,473,10.16
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,reported_with_fn_3,3,Results are based on a shorter time period than required.,288,6.18
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,133,2.86
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,8,0.17
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,2,0.04
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2024_07,2024-07,OP_18b,10/01/2022,09/30/2023,not_available_fn_1,1,The number of cases/patients is too few to report.,1,0.02
+2024_07,2024-07,OP_22,01/01/2022,12/31/2022,reported_clean,NONE,None,3828,82.2
+2024_07,2024-07,OP_22,01/01/2022,12/31/2022,not_available_fn_5,5,Results are not available for this reporting period.,692,14.86
+2024_07,2024-07,OP_22,01/01/2022,12/31/2022,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,133,2.86
+2024_07,2024-07,OP_22,01/01/2022,12/31/2022,not_available_fn_1,1,The number of cases/patients is too few to report.,3,0.06
+2024_07,2024-07,OP_22,01/01/2022,12/31/2022,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2024_07,2024-07,EDV,01/01/2022,12/31/2022,valid_categorical,NONE,None,3831,82.26
+2024_07,2024-07,EDV,01/01/2022,12/31/2022,unavailable_fn_5,5,Results are not available for this reporting period.,693,14.88
+2024_07,2024-07,EDV,01/01/2022,12/31/2022,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,133,2.86
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,reported_clean,NONE,None,2994,64.29
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,not_available_fn_1,1,The number of cases/patients is too few to report.,719,15.44
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,not_available_fn_5,5,Results are not available for this reporting period.,505,10.84
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,190,4.08
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,133,2.86
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,reported_with_fn_3,3,Results are based on a shorter time period than required.,90,1.93
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,14,0.3
+2024_07,2024-07,OP_18c,10/01/2022,09/30/2023,not_available_fn_7,7,No cases met the criteria for this measure.,12,0.26
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,reported_clean,NONE,None,3755,80.8
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,not_available_fn_5,5,Results are not available for this reporting period.,465,10.01
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,reported_with_fn_3,3,Results are based on a shorter time period than required.,281,6.05
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,132,2.84
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,8,0.17
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,3,0.06
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2024_10,2024-10,OP_18b,01/01/2023,12/31/2023,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2024_10,2024-10,OP_22,01/01/2022,12/31/2022,reported_clean,NONE,None,3810,81.99
+2024_10,2024-10,OP_22,01/01/2022,12/31/2022,not_available_fn_5,5,Results are not available for this reporting period.,701,15.09
+2024_10,2024-10,OP_22,01/01/2022,12/31/2022,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,132,2.84
+2024_10,2024-10,OP_22,01/01/2022,12/31/2022,not_available_fn_1,1,The number of cases/patients is too few to report.,3,0.06
+2024_10,2024-10,OP_22,01/01/2022,12/31/2022,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2024_10,2024-10,EDV,01/01/2022,12/31/2022,valid_categorical,NONE,None,3813,82.05
+2024_10,2024-10,EDV,01/01/2022,12/31/2022,unavailable_fn_5,5,Results are not available for this reporting period.,702,15.11
+2024_10,2024-10,EDV,01/01/2022,12/31/2022,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,132,2.84
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,reported_clean,NONE,None,2998,64.51
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,not_available_fn_1,1,The number of cases/patients is too few to report.,720,15.49
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,not_available_fn_5,5,Results are not available for this reporting period.,497,10.7
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,183,3.94
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,132,2.84
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,reported_with_fn_3,3,Results are based on a shorter time period than required.,85,1.83
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,20,0.43
+2024_10,2024-10,OP_18c,01/01/2023,12/31/2023,not_available_fn_7,7,No cases met the criteria for this measure.,12,0.26
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,reported_clean,NONE,None,3746,81.03
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,not_available_fn_5,5,Results are not available for this reporting period.,438,9.47
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,reported_with_fn_3,3,Results are based on a shorter time period than required.,228,4.93
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,134,2.9
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,68,1.47
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,6,0.13
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,1,0.02
+2025_07,2025-07,OP_18b,10/01/2023,09/30/2024,not_available_fn_7,7,No cases met the criteria for this measure.,1,0.02
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,reported_clean,NONE,None,3854,83.37
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,not_available_fn_5,5,Results are not available for this reporting period.,630,13.63
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,134,2.9
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,not_available_fn_7,7,No cases met the criteria for this measure.,2,0.04
+2025_07,2025-07,OP_22,01/01/2023,12/31/2023,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2025_07,2025-07,EDV,01/01/2023,12/31/2023,valid_categorical,NONE,None,3856,83.41
+2025_07,2025-07,EDV,01/01/2023,12/31/2023,unavailable_fn_5,5,Results are not available for this reporting period.,633,13.69
+2025_07,2025-07,EDV,01/01/2023,12/31/2023,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,134,2.9
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,reported_clean,NONE,None,2926,63.29
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,not_available_fn_1,1,The number of cases/patients is too few to report.,779,16.85
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,not_available_fn_5,5,Results are not available for this reporting period.,470,10.17
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,153,3.31
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,134,2.9
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,reported_with_fn_3,3,Results are based on a shorter time period than required.,67,1.45
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,"not_available_fn_1, 3, 29","1, 3, 29",The number of cases/patients is too few to report. | Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,65,1.41
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,15,0.32
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,not_available_fn_7,7,No cases met the criteria for this measure.,11,0.24
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,2,0.04
+2025_07,2025-07,OP_18c,10/01/2023,09/30/2024,"not_available_fn_3, 7, 29","3, 7, 29",Results are based on a shorter time period than required. | No cases met the criteria for this measure. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,reported_clean,NONE,None,3785,81.28
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,412,8.85
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,218,4.68
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,67,1.44
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,8,0.17
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,2,0.04
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_02,2026-02,OP_18b,04/01/2024,03/31/2025,not_available_fn_7,7,No cases met the criteria for this measure.,1,0.02
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,reported_clean,NONE,None,3812,81.86
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,not_available_fn_5,5,Results are not available for this reporting period.,645,13.85
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,reported_with_fn_2,2,Data submitted were based on a sample of cases/patients.,29,0.62
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,not_available_fn_1,1,The number of cases/patients is too few to report.,5,0.11
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,"not_available_fn_2, 7","2, 7",Data submitted were based on a sample of cases/patients. | No cases met the criteria for this measure.,2,0.04
+2026_02,2026-02,OP_22,01/01/2024,12/31/2024,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_02,2026-02,EDV,01/01/2024,12/31/2024,valid_categorical,NONE,None,3846,82.59
+2026_02,2026-02,EDV,01/01/2024,12/31/2024,unavailable_fn_5,5,Results are not available for this reporting period.,648,13.91
+2026_02,2026-02,EDV,01/01/2024,12/31/2024,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,reported_clean,NONE,None,3752,80.57
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,444,9.53
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,222,4.77
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,67,1.44
+2026_02,2026-02,OP_18a,04/01/2024,03/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,9,0.19
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,reported_clean,NONE,None,2911,62.51
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,836,17.95
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,444,9.53
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,152,3.26
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,52,1.12
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,"not_available_fn_1, 3, 29","1, 3, 29",The number of cases/patients is too few to report. | Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,48,1.03
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,24,0.52
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,18,0.39
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,not_available_fn_7,7,No cases met the criteria for this measure.,8,0.17
+2026_02,2026-02,OP_18c,04/01/2024,03/31/2025,"not_available_fn_3, 7, 29","3, 7, 29",Results are based on a shorter time period than required. | No cases met the criteria for this measure. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,reported_clean,NONE,None,2149,46.15
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,1408,30.23
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,444,9.53
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,not_available_fn_7,7,No cases met the criteria for this measure.,195,4.19
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,163,3.5
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,115,2.47
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,88,1.89
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,"not_available_fn_1, 3, 29","1, 3, 29",The number of cases/patients is too few to report. | Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,44,0.94
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,28,0.6
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,15,0.32
+2026_02,2026-02,OP_18d,04/01/2024,03/31/2025,"not_available_fn_3, 7, 29","3, 7, 29",Results are based on a shorter time period than required. | No cases met the criteria for this measure. | This measure was calculated using partial performance period data due to a CMS-approved exception.,8,0.17
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,reported_clean,NONE,None,3922,84.2
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,not_available_fn_5,5,Results are not available for this reporting period.,398,8.54
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,159,3.41
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,2,0.04
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,2,0.04
+2026_08,2026-08,OP_18b,10/01/2024,09/30/2025,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,reported_clean,NONE,None,3792,81.41
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,not_available_fn_5,5,Results are not available for this reporting period.,657,14.1
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,reported_with_fn_2,2,Data submitted were based on a sample of cases/patients.,29,0.62
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,not_available_fn_1,1,The number of cases/patients is too few to report.,5,0.11
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,"not_available_fn_2, 7","2, 7",Data submitted were based on a sample of cases/patients. | No cases met the criteria for this measure.,2,0.04
+2026_08,2026-08,OP_22,01/01/2024,12/31/2024,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_08,2026-08,EDV,01/01/2024,12/31/2024,valid_categorical,NONE,None,3826,82.14
+2026_08,2026-08,EDV,01/01/2024,12/31/2024,unavailable_fn_5,5,Results are not available for this reporting period.,660,14.17
+2026_08,2026-08,EDV,01/01/2024,12/31/2024,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,reported_clean,NONE,None,3893,83.58
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,not_available_fn_5,5,Results are not available for this reporting period.,430,9.23
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,159,3.41
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,3,0.06
+2026_08,2026-08,OP_18a,10/01/2024,09/30/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,1,0.02
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,reported_clean,NONE,None,2975,63.87
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,910,19.54
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,not_available_fn_5,5,Results are not available for this reporting period.,430,9.23
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,94,2.02
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,48,1.03
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,20,0.43
+2026_08,2026-08,OP_18c,10/01/2024,09/30/2025,not_available_fn_7,7,No cases met the criteria for this measure.,9,0.19
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,reported_clean,NONE,None,2285,49.06
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,1411,30.29
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,not_available_fn_5,5,Results are not available for this reporting period.,430,9.23
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,not_available_fn_7,7,No cases met the criteria for this measure.,198,4.25
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,79,1.7
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,67,1.44
+2026_08,2026-08,OP_18d,10/01/2024,09/30/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,16,0.34
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,reported_clean,NONE,None,3932,84.47
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,399,8.57
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,144,3.09
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,3,0.06
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,2,0.04
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,1,0.02
+2026_10_current,2026-10,OP_18b,01/01/2025,12/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,reported_clean,NONE,None,3777,81.14
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,not_available_fn_5,5,Results are not available for this reporting period.,669,14.37
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,reported_with_fn_2,2,Data submitted were based on a sample of cases/patients.,29,0.62
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,not_available_fn_1,1,The number of cases/patients is too few to report.,5,0.11
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,"not_available_fn_2, 7","2, 7",Data submitted were based on a sample of cases/patients. | No cases met the criteria for this measure.,2,0.04
+2026_10_current,2026-10,OP_22,01/01/2024,12/31/2024,not_available_fn_12,12,This measure does not apply to this hospital for this reporting period.,1,0.02
+2026_10_current,2026-10,EDV,01/01/2024,12/31/2024,valid_categorical,NONE,None,3811,81.87
+2026_10_current,2026-10,EDV,01/01/2024,12/31/2024,unavailable_fn_5,5,Results are not available for this reporting period.,672,14.44
+2026_10_current,2026-10,EDV,01/01/2024,12/31/2024,unavailable_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,reported_clean,NONE,None,3904,83.87
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,431,9.26
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,142,3.05
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,4,0.09
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,1,0.02
+2026_10_current,2026-10,OP_18a,01/01/2025,12/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,reported_clean,NONE,None,2985,64.12
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,910,19.55
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,431,9.26
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,92,1.98
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,38,0.82
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,16,0.34
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,not_available_fn_7,7,No cases met the criteria for this measure.,10,0.21
+2026_10_current,2026-10,OP_18c,01/01/2025,12/31/2025,"not_available_fn_1, 3, 29","1, 3, 29",The number of cases/patients is too few to report. | Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,reported_clean,NONE,None,2316,49.75
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,not_available_fn_1,1,The number of cases/patients is too few to report.,1373,29.5
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,not_available_fn_5,5,Results are not available for this reporting period.,431,9.26
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,not_available_fn_7,7,No cases met the criteria for this measure.,216,4.64
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,not_available_fn_19,19,Data are shown only for hospitals that participate in the Inpatient Quality Reporting (IQR) and Outpatient Quality Reporting (OQR) programs.,172,3.69
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,reported_with_fn_3,3,Results are based on a shorter time period than required.,67,1.44
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,"not_available_fn_1, 3","1, 3",The number of cases/patients is too few to report. | Results are based on a shorter time period than required.,57,1.22
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,"not_available_fn_3, 7","3, 7",Results are based on a shorter time period than required. | No cases met the criteria for this measure.,22,0.47
+2026_10_current,2026-10,OP_18d,01/01/2025,12/31/2025,"reported_with_fn_3, 29","3, 29",Results are based on a shorter time period than required. | This measure was calculated using partial performance period data due to a CMS-approved exception.,1,0.02

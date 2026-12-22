@@ -1,0 +1,57 @@
+outcome,n_obs,pseudo_r2,term,log_odds,se_state_cluster,odds_ratio,or_ci95_lo,or_ci95_hi,p_value
+Persistent Joint Deterioration,3459,0.0828,edv_cat_medium,0.7933,0.1582,2.211,1.621,3.014,5.280074105667646e-07
+Persistent Joint Deterioration,3459,0.0828,edv_cat_high,0.7422,0.2135,2.1,1.382,3.192,0.000508968553185899
+Persistent Joint Deterioration,3459,0.0828,edv_cat_very high,0.9258,0.2057,2.524,1.687,3.777,6.736929929553643e-06
+Persistent Joint Deterioration,3459,0.0828,ruca_cat_Small Town (RUCA 7-9),0.635,0.2421,1.887,1.174,3.033,0.008714032379129193
+Persistent Joint Deterioration,3459,0.0828,ruca_cat_Micropolitan / Large Town (RUCA 4-6),0.3659,0.2599,1.442,0.866,2.4,0.15907668702084488
+Persistent Joint Deterioration,3459,0.0828,ruca_cat_Urban Core (RUCA 1-3),0.1549,0.3142,1.168,0.631,2.162,0.6220340575125589
+Persistent Joint Deterioration,3459,0.0828,own_cat_Proprietary / For-Profit,-0.2258,0.139,0.798,0.608,1.048,0.10442944967015982
+Persistent Joint Deterioration,3459,0.0828,own_cat_Government / Public,-0.2341,0.1476,0.791,0.592,1.057,0.11285388819111991
+Persistent Joint Deterioration,3459,0.0828,ht_cat_Acute Care,1.1568,0.2128,3.18,2.095,4.826,5.475669243596116e-08
+Persistent Joint Deterioration,3459,0.0828,reg_cat_South,-0.4396,0.2074,0.644,0.429,0.967,0.03404436545436906
+Persistent Joint Deterioration,3459,0.0828,reg_cat_West,-0.4476,0.2333,0.639,0.405,1.01,0.05510219582877165
+Persistent Joint Deterioration,3459,0.0828,reg_cat_Northeast,0.2711,0.2413,1.311,0.817,2.104,0.26125438581610005
+Persistent Joint Deterioration,3459,0.0828,op18b_e0_10m,-0.01,0.0196,0.99,0.953,1.029,0.6111540653021942
+Persistent Joint Deterioration,3459,0.0828,op22_e0,-0.2204,0.051,0.802,0.726,0.887,1.549464192003306e-05
+Disagreement: Throughput-Only,3459,0.0203,edv_cat_medium,0.2622,0.1193,1.3,1.029,1.642,0.02796551684993558
+Disagreement: Throughput-Only,3459,0.0203,edv_cat_high,0.4186,0.1601,1.52,1.111,2.08,0.008930070262384578
+Disagreement: Throughput-Only,3459,0.0203,edv_cat_very high,0.4678,0.1934,1.596,1.093,2.333,0.015589347985059785
+Disagreement: Throughput-Only,3459,0.0203,ruca_cat_Small Town (RUCA 7-9),-0.3212,0.1802,0.725,0.509,1.033,0.07473341060715809
+Disagreement: Throughput-Only,3459,0.0203,ruca_cat_Micropolitan / Large Town (RUCA 4-6),-0.1004,0.1914,0.904,0.622,1.316,0.5997666540120943
+Disagreement: Throughput-Only,3459,0.0203,ruca_cat_Urban Core (RUCA 1-3),0.1706,0.1859,1.186,0.824,1.708,0.3588974735973952
+Disagreement: Throughput-Only,3459,0.0203,own_cat_Proprietary / For-Profit,-0.2167,0.1612,0.805,0.587,1.104,0.17885696658605388
+Disagreement: Throughput-Only,3459,0.0203,own_cat_Government / Public,0.1108,0.1225,1.117,0.879,1.42,0.36560169043039237
+Disagreement: Throughput-Only,3459,0.0203,ht_cat_Acute Care,0.0588,0.1617,1.061,0.772,1.456,0.7162191490928467
+Disagreement: Throughput-Only,3459,0.0203,reg_cat_South,-0.0695,0.1283,0.933,0.725,1.2,0.5881446273273228
+Disagreement: Throughput-Only,3459,0.0203,reg_cat_West,0.0861,0.1444,1.09,0.821,1.447,0.5507443408837964
+Disagreement: Throughput-Only,3459,0.0203,reg_cat_Northeast,0.0553,0.179,1.057,0.744,1.501,0.7572881928044595
+Disagreement: Throughput-Only,3459,0.0203,op18b_e0_10m,-0.0736,0.0155,0.929,0.901,0.958,2.04934026265317e-06
+Disagreement: Throughput-Only,3459,0.0203,op22_e0,0.1807,0.025,1.198,1.141,1.258,4.659473397151556e-13
+Disagreement: LWBS-Only,3459,0.0538,edv_cat_medium,-0.3643,0.2044,0.695,0.465,1.037,0.07470355722817168
+Disagreement: LWBS-Only,3459,0.0538,edv_cat_high,-0.6364,0.2409,0.529,0.33,0.849,0.008247689702306453
+Disagreement: LWBS-Only,3459,0.0538,edv_cat_very high,-0.2383,0.3067,0.788,0.432,1.437,0.4371129325323122
+Disagreement: LWBS-Only,3459,0.0538,ruca_cat_Small Town (RUCA 7-9),0.334,0.2998,1.396,0.776,2.513,0.26532944383650625
+Disagreement: LWBS-Only,3459,0.0538,ruca_cat_Micropolitan / Large Town (RUCA 4-6),0.161,0.2914,1.175,0.664,2.079,0.5804491625608182
+Disagreement: LWBS-Only,3459,0.0538,ruca_cat_Urban Core (RUCA 1-3),0.0606,0.2891,1.063,0.603,1.873,0.8338657309092741
+Disagreement: LWBS-Only,3459,0.0538,own_cat_Proprietary / For-Profit,0.321,0.2022,1.378,0.927,2.049,0.11250729165727416
+Disagreement: LWBS-Only,3459,0.0538,own_cat_Government / Public,-0.0561,0.1658,0.945,0.683,1.308,0.7350671016059329
+Disagreement: LWBS-Only,3459,0.0538,ht_cat_Acute Care,0.3306,0.2475,1.392,0.857,2.261,0.18162846832333313
+Disagreement: LWBS-Only,3459,0.0538,reg_cat_South,-0.0751,0.2102,0.928,0.614,1.401,0.7210065934712175
+Disagreement: LWBS-Only,3459,0.0538,reg_cat_West,-0.0983,0.2274,0.906,0.58,1.415,0.665525271466028
+Disagreement: LWBS-Only,3459,0.0538,reg_cat_Northeast,-0.9274,0.1679,0.396,0.285,0.55,3.302157434749696e-08
+Disagreement: LWBS-Only,3459,0.0538,op18b_e0_10m,0.1042,0.0258,1.11,1.055,1.167,5.2271594956452846e-05
+Disagreement: LWBS-Only,3459,0.0538,op22_e0,-0.5789,0.1056,0.561,0.456,0.689,4.230751411282126e-08
+Surge & Recovery,3459,0.017,edv_cat_medium,-0.2023,0.15,0.817,0.609,1.096,0.17748949509029543
+Surge & Recovery,3459,0.017,edv_cat_high,-0.2887,0.1647,0.749,0.542,1.035,0.07959789113742811
+Surge & Recovery,3459,0.017,edv_cat_very high,-0.6595,0.1619,0.517,0.377,0.71,4.637694683869217e-05
+Surge & Recovery,3459,0.017,ruca_cat_Small Town (RUCA 7-9),0.2097,0.2589,1.233,0.743,2.049,0.41785615331878834
+Surge & Recovery,3459,0.017,ruca_cat_Micropolitan / Large Town (RUCA 4-6),0.0968,0.2141,1.102,0.724,1.676,0.651182171330912
+Surge & Recovery,3459,0.017,ruca_cat_Urban Core (RUCA 1-3),0.2026,0.2364,1.225,0.771,1.946,0.39132282896434856
+Surge & Recovery,3459,0.017,own_cat_Proprietary / For-Profit,0.0036,0.1605,1.004,0.733,1.375,0.9821933034989545
+Surge & Recovery,3459,0.017,own_cat_Government / Public,0.0169,0.1427,1.017,0.769,1.345,0.9056008406766688
+Surge & Recovery,3459,0.017,ht_cat_Acute Care,-0.2898,0.1632,0.748,0.544,1.031,0.0758594757216924
+Surge & Recovery,3459,0.017,reg_cat_South,0.4744,0.1691,1.607,1.154,2.238,0.005026368372326947
+Surge & Recovery,3459,0.017,reg_cat_West,0.0789,0.1998,1.082,0.732,1.601,0.6928502498206596
+Surge & Recovery,3459,0.017,reg_cat_Northeast,-0.1936,0.3102,0.824,0.449,1.513,0.532475787617851
+Surge & Recovery,3459,0.017,op18b_e0_10m,0.0614,0.0144,1.063,1.034,1.094,1.9084401796509264e-05
+Surge & Recovery,3459,0.017,op22_e0,0.0301,0.0379,1.031,0.957,1.11,0.4279397705023139

@@ -1,0 +1,29 @@
+{
+  "pjd_indicator": {
+    "n_hospitals": 3442,
+    "n_states_ge10": 48,
+    "observed_f_stat": 6.142,
+    "null_f_mean": 1.0,
+    "null_f_p99": 1.532,
+    "eta_squared_state_share": 0.0784,
+    "permutation_p_value": 0.0004997501249375312
+  },
+  "d20_18b": {
+    "n_hospitals": 3442,
+    "n_states_ge10": 48,
+    "observed_f_stat": 8.087,
+    "null_f_mean": 1.005,
+    "null_f_p99": 1.573,
+    "eta_squared_state_share": 0.1007,
+    "permutation_p_value": 0.0004997501249375312
+  },
+  "d20_22": {
+    "n_hospitals": 3442,
+    "n_states_ge10": 48,
+    "observed_f_stat": 4.524,
+    "null_f_mean": 0.994,
+    "null_f_p99": 1.916,
+    "eta_squared_state_share": 0.059,
+    "permutation_p_value": 0.0004997501249375312
+  }
+}

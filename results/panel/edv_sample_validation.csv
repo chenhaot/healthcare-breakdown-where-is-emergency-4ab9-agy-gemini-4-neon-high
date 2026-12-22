@@ -1,0 +1,6 @@
+edv_raw,edv_derived,n_obs,overall_exact_match_pct
+high,high,3301,100.0
+low,low,9293,100.0
+medium,high,1,100.0
+medium,medium,5475,100.0
+very high,very high,3845,100.0

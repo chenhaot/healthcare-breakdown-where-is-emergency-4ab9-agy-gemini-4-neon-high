@@ -1,0 +1,5 @@
+Measure ID,Measure Name,Start Date,End Date,n_rows,n_numeric,n_hospitals
+REH_OP_18a,"Average (median) time all patients spent in the emergency department before leaving from the visit, including psychiatric/mental health patients and patients who were transferred to another facility. A lower number of minutes is better",01/01/2025,12/31/2025,49,42,49
+REH_OP_18b,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",01/01/2025,12/31/2025,49,42,49
+REH_OP_18c,Average (median) time psychiatric/mental health patients spent in the emergency department before leaving from the visit. A lower number of minutes is better,01/01/2025,12/31/2025,49,16,49
+REH_OP_18d,Average (median) time patients spent in the emergency department before being transferred to another facility. A lower number of minutes is better,01/01/2025,12/31/2025,49,26,49

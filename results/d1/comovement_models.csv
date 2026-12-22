@@ -1,0 +1,25 @@
+panel,model,x_var,weighted,n_obs,n_hospitals,beta_per_1min,se_hosp_cluster,se_state_cluster,beta_per_10min,ci95_lo_per_10min,ci95_hi_per_10min,beta_per_30min,t_stat,p_value,r2_within,r2_overall
+unbalanced_paired_11yr,Pooled Cross-Sectional OLS,op18b,False,38587,4465,0.02043,0.00052,0.00116,0.2043,0.1941,0.2145,0.613,39.29,0.0,0.1193,0.2126
+unbalanced_paired_11yr,Year FE Only,op18b,False,38587,4465,0.0201,0.00052,0.00113,0.201,0.1907,0.2113,0.603,38.35,0.0,0.1186,0.348
+unbalanced_paired_11yr,"TWFE (Hospital + Year FE, Unweighted)",op18b,False,38587,4465,0.02465,0.00097,0.00133,0.2465,0.2274,0.2656,0.739,25.28,9.291430246641893e-140,0.1242,0.0548
+unbalanced_paired_11yr,TWFE (OP-22 Denominator-Weighted),op18b,True,38587,4465,0.0254,0.00106,0.00148,0.254,0.2332,0.2749,0.762,23.88,5.711549476348913e-125,0.212,0.1016
+unbalanced_paired_11yr,TWFE Naive Same-Release OP-18b (Misaligned Check),op18b_same_release,False,38463,4456,0.02166,0.00113,0.00141,0.2166,0.1944,0.2387,0.65,19.14,3.1169252974311125e-81,0.1023,0.2485
+unbalanced_paired_11yr,First-Differences (Consecutive Year Changes + Year FE),d_op18b,False,32573,4264,0.02092,0.00129,,0.2092,0.1838,0.2346,0.628,16.16,9.532766344201964e-59,0.0899,0.0899
+unbalanced_paired_11yr,Poisson QMLE (Mundlak CRE + Sample Offset; IRR/10m=1.0668),op18b_within,True,38587,4465,0.01166,0.00172,,0.1166,0.0829,0.1503,0.35,6.79,1.1447920447482552e-11,,
+balanced_11yr,Pooled Cross-Sectional OLS,op18b,False,21571,1961,0.02125,0.00076,0.00144,0.2125,0.1977,0.2274,0.638,28.09,1.5829073814385725e-170,0.1627,0.2224
+balanced_11yr,Year FE Only,op18b,False,21571,1961,0.0205,0.00078,0.00134,0.205,0.1897,0.2204,0.615,26.21,4.542266614874178e-149,0.1603,0.3879
+balanced_11yr,"TWFE (Hospital + Year FE, Unweighted)",op18b,False,21571,1961,0.02674,0.00141,0.00155,0.2674,0.2397,0.295,0.802,18.94,2.976229756279674e-79,0.173,-0.0685
+balanced_11yr,TWFE (OP-22 Denominator-Weighted),op18b,True,21571,1961,0.02605,0.0013,0.00162,0.2605,0.2351,0.2859,0.781,20.11,5.188895371954206e-89,0.2257,0.0473
+balanced_11yr,TWFE Naive Same-Release OP-18b (Misaligned Check),op18b_same_release,False,21571,1961,0.02333,0.00162,0.00167,0.2333,0.2015,0.2651,0.7,14.4,9.482270317515371e-47,0.1427,0.1948
+balanced_11yr,First-Differences (Consecutive Year Changes + Year FE),d_op18b,False,19610,1961,0.02086,0.00183,,0.2086,0.1727,0.2445,0.626,11.39,4.9566679779750404e-30,0.1104,0.1104
+balanced_11yr,Poisson QMLE (Mundlak CRE + Sample Offset; IRR/10m=1.0629),op18b_within,True,21571,1961,0.01214,0.00204,,0.1214,0.0815,0.1613,0.364,5.96,2.5171408498465077e-09,,
+balanced_9yr_noncovid,Pooled Cross-Sectional OLS,op18b,False,23292,2588,0.02079,0.00064,0.00146,0.2079,0.1953,0.2205,0.624,32.33,2.759093858254004e-224,0.1419,0.1959
+balanced_9yr_noncovid,Year FE Only,op18b,False,23292,2588,0.02014,0.00067,0.00134,0.2014,0.1883,0.2144,0.604,30.24,5.123145744468832e-197,0.1401,0.4428
+balanced_9yr_noncovid,"TWFE (Hospital + Year FE, Unweighted)",op18b,False,23292,2588,0.02726,0.00128,0.00164,0.2726,0.2474,0.2977,0.818,21.25,3.5191283483972867e-99,0.1517,0.0035
+balanced_9yr_noncovid,TWFE (OP-22 Denominator-Weighted),op18b,True,23292,2588,0.02706,0.00124,0.00167,0.2706,0.2463,0.2948,0.812,21.86,9.221571246803107e-105,0.2264,0.0301
+balanced_9yr_noncovid,TWFE Naive Same-Release OP-18b (Misaligned Check),op18b_same_release,False,23292,2588,0.02442,0.00158,0.00189,0.2442,0.2132,0.2753,0.733,15.43,2.173026201043801e-53,0.1317,0.2022
+balanced_9yr_noncovid,First-Differences (Consecutive Year Changes + Year FE),d_op18b,False,18116,2588,0.02211,0.00219,,0.2211,0.1783,0.264,0.663,10.12,4.70498034158595e-24,0.0525,0.0525
+balanced_9yr_noncovid,Poisson QMLE (Mundlak CRE + Sample Offset; IRR/10m=1.0658),op18b_within,True,23292,2588,0.0135,0.00216,,0.135,0.0927,0.1774,0.405,6.25,4.157960480090213e-10,,
+era_cohort_n3398,"Era Long-Diff: Pre (2017-18) -> Surge (2021-22) (r=0.412, rho=0.502)",delta_op18b,False,3398,3398,0.03043,0.00235,,0.3043,0.2583,0.3504,0.913,12.96,2.178686961869817e-38,0.1701,0.1701
+era_cohort_n3398,"Era Long-Diff: Pre (2017-18) -> Post (2023-24) (r=0.389, rho=0.458)",delta_op18b,False,3398,3398,0.02517,0.00116,,0.2517,0.2289,0.2744,0.755,21.65,6.108202698977299e-104,0.1515,0.1515
+era_cohort_n3398,"Era Long-Diff: Surge (2021-22) -> Post (2023-24) (r=0.244, rho=0.344)",delta_op18b,False,3398,3398,0.02453,0.00197,,0.2453,0.2067,0.2838,0.736,12.47,1.0751976400169977e-35,0.0597,0.0597

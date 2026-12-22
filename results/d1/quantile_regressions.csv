@@ -1,0 +1,7 @@
+spec,quantile,n_obs,beta_per_10min,ci95_lo_per_10min,ci95_hi_per_10min
+pooled_with_year_fe,0.5,38587,0.1754,0.1724,0.1785
+within_hospital_demeaned_year_fe,0.5,38587,0.2115,0.207,0.2159
+pooled_with_year_fe,0.75,38587,0.2439,0.2394,0.2484
+within_hospital_demeaned_year_fe,0.75,38587,0.2532,0.2469,0.2595
+pooled_with_year_fe,0.9,38587,0.3125,0.3049,0.3201
+within_hospital_demeaned_year_fe,0.9,38587,0.3166,0.3034,0.3298

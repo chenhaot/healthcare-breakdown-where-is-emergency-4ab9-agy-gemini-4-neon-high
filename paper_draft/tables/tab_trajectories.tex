@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Pre-registered 5-group multi-era hospital trajectory typology ($N = 3{,}461$ hospitals observed across $\ezero$: 2018--2019, $\eone$: 2021--2022, and $\etwo$: 2023--2024; primary thresholds $\Delta_{20}^{\text{18b}} \ge +15\text{ min}$, $\Delta_{20}^{\text{22}} \ge +1.0\text{ pp}$). Manski bounds incorporate all $389$ unclassified $\ezero$ hospitals ($N_{\ezero} = 3{,}850$). \textbf{Bold} highlights the dominant concentration of national post-surge \lwbs visits in \pjd hospitals.}
+\label{tab:trajectories}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrccccccc@{}}
+\toprule
+\textbf{Trajectory Group} & $n$ & \textbf{Share \%} & \textbf{Manski Bounds} & \multicolumn{2}{c}{\textbf{Mean \opb (min)}} & \multicolumn{2}{c}{\textbf{Mean \optwo (\%)}} & \textbf{Share of $\etwo$} \\
+\cmidrule(lr){5-6} \cmidrule(lr){7-8}
+\textbf{(Primary Thresholds)} & \textbf{Hosp.} & \textbf{(95\% Boot CI)} & \textbf{(All $N_{\ezero}=3{,}850$)} & $\ezero \to \eone \to \etwo$ & $\Delta_{20}$ & $\ezero \to \eone \to \etwo$ & $\Delta_{20}$ & \textbf{\lwbs Visits} \\
+\midrule
+\textbf{Persistent Joint Det.\ (\pjd)} & \textbf{945} & \textbf{27.3} {\scriptsize (25.9--28.8)} & 24.6--34.7\% & 150.1 $\to$ 185.2 $\to$ 194.7 & \textbf{$+$44.6} & 1.32 $\to$ 3.61 $\to$ 3.53 & \textbf{$+$2.21} & \textbf{50.2\%} (1.58M) \\
+Disagree: Throughput-Only & 965 & 27.9 {\scriptsize (26.4--29.4)} & 25.1--35.2\% & 146.0 $\to$ 174.5 $\to$ 178.5 & $+$32.5 & 1.70 $\to$ 2.37 $\to$ 1.47 & $-$0.23 & 23.2\% (0.73M) \\
+Disagree: \lwbs-Only & 293 & 8.5 {\scriptsize (7.6--9.4)} & 7.6--17.7\% & 143.7 $\to$ 152.0 $\to$ 144.6 & $+$0.9 & 0.92 $\to$ 2.47 $\to$ 2.32 & $+$1.40 & 9.1\% (0.29M) \\
+Surge \& Recovery & 459 & 13.3 {\scriptsize (12.2--14.5)} & 11.9--22.0\% & 148.7 $\to$ 166.2 $\to$ 149.1 & $+$0.4 & 1.63 $\to$ 2.65 $\to$ 1.26 & $-$0.37 & 8.8\% (0.28M) \\
+Stable / Improved & 799 & 23.1 {\scriptsize (21.7--24.6)} & 20.8--30.9\% & 134.7 $\to$ 131.6 $\to$ 129.3 & $-$5.4 & 1.44 $\to$ 1.18 $\to$ 0.91 & $-$0.53 & 8.7\% (0.27M) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,6 @@
+panel_name,n_hospitals,n_hospital_years,n_periods
+"Unbalanced (all 11 non-overlapping periods 2014-2024, paired)",4465,38587,11
+Strict 11-year Balanced (paired in all 11 periods 2014-2024),1961,21571,11
+"9-year Non-COVID-Waiver Balanced (2014-2018, 2021-2024)",2588,23292,9
+"6-year Modern Balanced (2017-2018, 2021-2024)",2919,17514,6
+Stable-Attribute 9-year Non-COVID-Waiver Balanced,2249,20241,9

@@ -1,0 +1,122 @@
+\section{Results}
+\label{sec:results}
+
+We present our empirical findings across five parts: national balanced versus unbalanced trajectories (\secref{sec:res_trends}), variance decomposition and within-hospital co-movement (\secref{sec:res_d1}), multi-era hospital trajectories and persistence (\secref{sec:res_d2}), structural and geographic concentration (\secref{sec:res_d3}), and alternative explanations and robustness checks (\secref{sec:res_robust}).
+
+\subsection{National Trends: Reporting Composition Bias and Post-2022 Decoupling}
+\label{sec:res_trends}
+
+Comparing balanced and unbalanced panels side by side (\figref{fig:national_trends} and \tabref{tab:national_trends}) reveals three core national dynamics that single-panel analyses obscure.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig01_national_trends.pdf}
+\caption{National trajectories (\cy 2014--2024, plus standalone \cy 2025 \opb update) for \captiona~\opb discharged \ed arrival-to-departure throughput (minutes) and \captionb~\optwo left without being seen (\%), comparing strict 11-year balanced ($n = 1{,}961$), 9-year non-\textsc{COVID} sample-weighted balanced ($n = 2{,}588$, broken across excluded 2019--2020 years), and unbalanced all-reporter ($n = 2{,}921\text{--}4{,}081$) panels. Shaded bands show 95\% hospital-clustered bootstrap CIs ($B = 1{,}000$); vertical gray bands mark \textsc{COVID-19} \ece reporting breaks. Balanced cohorts reveal steady pre-pandemic \opb lengthening masked by reporting expansion in the unbalanced series, followed by asymmetric post-2022 recovery.}
+\label{fig:national_trends}
+\end{figure}
+
+\input{tables/tab_national_trends}
+
+\para{Pre-pandemic composition illusion (2014--2018).}
+In the unbalanced all-reporters series, mean \opb appeared to improve by $-4.3\text{ min}$ between 2014 and 2018 ($144.6 \to 140.3\text{ min}$). Holding hospital composition fixed overturns this appearance: in both balanced panels, \opb lengthened steadily before the pandemic ($149.5 \to 152.6\text{ min}$ in the 9-year balanced cohort; $149.8 \to 152.7\text{ min}$ in the strict 11-year balanced cohort; and $149.8 \to 155.4\text{ min}$ sample-weighted). The unbalanced dip reflects reporting expansion among roughly $730$ smaller, faster rural and Critical Access Hospitals entering \cms reporting between 2014 and 2018.
+
+\para{Pandemic surge (2021--2022).}
+Both indicators surged simultaneously across every cohort after the \cy 2020 volume trough ($108.7\text{M}$ \ed visits). In the 9-year balanced panel, mean \opb jumped $+26.0\text{ min}$ from $152.6\text{ min}$ (2018) to $178.6\text{ min}$ (2022; 95th percentile $226 \to 265\text{ min}$), while \optwo jumped $+1.24\text{ pp}$ from $1.65\%$ to $2.89\%$ (visit-weighted $1.84\% \to 3.18\%$; 95th percentile $5\% \to 8\%$). Nationally across all reporting hospitals, estimated annual \lwbs visits peaked at \textbf{4.07 million} in \cy 2022, up from $2.48\text{M}$ in \cy 2018.
+
+\para{Asymmetric post-surge recovery (2022--2025).}
+After 2022, the two national indicators decoupled. \optwo recovered roughly two-thirds of its surge by \cy 2024 ($2.89\% \to 2.04\%$ in the 9-year balanced cohort; $2.39\% \to 1.68\%$ unbalanced; $4.07\text{M} \to 2.95\text{M}$ estimated \lwbs visits), though remaining significantly above 2018 levels. By contrast, \opb barely receded: the balanced mean fell only $-3.6\text{ min}$ ($178.6 \to 174.9\text{ min}$), sample-weighted balanced \opb stayed flat at its peak (\textbf{179.9 min}), and the standalone \cy 2025 unbalanced \opb update ($156.9\text{ min}$, 95\% CI: $155.5\text{--}158.3$, median $149.0\text{ min}$, $n = 4{,}077$) confirms discharged throughput has settled onto a slower post-pandemic plateau.
+
+\subsection{Variance Decomposition and Within-Hospital Co-Movement (Direction D1)}
+\label{sec:res_d1}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig02_variance_and_nonlinear.pdf}
+\caption{\captiona~Hierarchical \reml mixed-effects variance decomposition into State, Hospital-within-State, Common Period (Year FE), and Within-Hospital Residual shares across unbalanced ($N = 38{,}587$) and 9-year balanced ($N = 23{,}292$) panels. \captionb~Piecewise-linear spline \twfe estimates of the within-hospital \optwo slope (pp per $+10\text{ min}$ \opb, 95\% hospital-clustered CIs) across five throughput regimes, showing an almost three-fold slope increase from $<120\text{ min}$ to $180\text{--}210\text{ min}$.}
+\label{fig:variance_nonlinear}
+\end{figure}
+
+\para{Structural vs.\ temporal variance.}
+Hierarchical variance decomposition (\figref{fig:variance_nonlinear}a) shows sharply different variance architectures for the two indicators. \opb is overwhelmingly structural: $80.5\%$ of total variance in the unbalanced panel ($75.6\%$ in the 9-year balanced cohort) lies between hospitals (\reml State ICC $= 37.0\%$ unbalanced / $18.0\%$ balanced; Hospital-within-State $= 46.0\%$ / $56.2\%$), with $3.8\%\text{--}6.9\%$ from common national period shocks and $13.2\%\text{--}18.9\%$ within hospitals over time. Conversely, \optwo is roughly half structural and half within-hospital: $43.4\%\text{--}47.7\%$ lies between hospitals (\reml State ICC $= 6.5\%\text{--}9.6\%$), $3.2\%\text{--}5.1\%$ reflects common period shocks, and $54.2\%\text{--}61.3\%$ reflects within-hospital temporal variation (combining local surges/interventions and integer percentage rounding).
+
+\input{tables/tab_comovement}
+
+\para{Within-hospital co-movement exceeds cross-sectional baselines.}
+\Tabref{tab:comovement} tests Hypothesis~H1 across estimators and panels. Controlling for hospital and year fixed effects \emph{increases} the estimated \opb--\optwo slope over Pooled \ols ($+0.204\text{ pp}$ per $+10\text{ min}$) to \textbf{$+0.2465\text{ pp}$} (95\% CI: $0.2274\text{--}0.2656$, $t = 25.28$, $p < 10^{-139}$) in the unbalanced 11-year panel, \textbf{$+0.2674\text{ pp}$} ($0.2397\text{--}0.2950$) in the strict 11-year balanced panel, and \textbf{$+0.2726\text{ pp}$} ($0.2474\text{--}0.2977$) in the 9-year non-\textsc{COVID} balanced panel. Substantively, a $+30$-minute within-hospital slowdown in discharged throughput associates with $+0.74$ to $+0.82\text{ pp}$ higher \lwbs---nearly half the pre-pandemic national mean. State-clustered standard errors ($0.00133$ vs.\ $0.00097$ hospital-clustered) leave all results highly significant ($t > 18$). Denominator-weighted \twfe ($+0.254\text{--}+0.271\text{ pp}$), First-Differences ($+0.209\text{ pp}$), and multi-year Era Long-Differences ($+0.304\text{ pp}$ pre-to-surge; $+0.252\text{ pp}$ pre-to-post) all confirm strong positive coupling. Under Poisson \qmle with a $\log(\text{Sample})$ offset, each $+10\text{ min}$ increase in \opb associates with a $+6.7\%$ relative increase in \lwbs rate ($\text{IRR} = 1.0668$, AME $= +0.117\text{ pp}$, $p = 1.1 \times 10^{-11}$). Notably, naive same-release pairing attenuates the \twfe slope by $12\%$ ($+0.2166$ vs.\ $+0.2465$), confirming measurement-misalignment bias.
+
+\para{Nonlinear crowding acceleration and subgroup slopes.}
+In piecewise-linear spline \twfe (\figref{fig:variance_nonlinear}b), within-hospital coupling nearly triples across crowding regimes: from $+0.111\text{ pp}$ per $+10\text{ min}$ (95\% CI: $0.082\text{--}0.140$) below $120\text{ min}$, to $+0.234\text{ pp}$ ($120\text{--}150\text{ min}$), $+0.300\text{ pp}$ ($150\text{--}180\text{ min}$), and $+0.314\text{ pp}$ ($180\text{--}210\text{ min}$; $+0.334\text{ pp}$ in the 9-year balanced cohort), before partially flattening to $+0.216\text{ pp}$ at $\ge 210\text{ min}$. Within-hospital quantile regressions confirm upper-tail amplification ($q_{50} = +0.212$, $q_{75} = +0.253$, $q_{90} = +0.317\text{ pp}$ per $+10\text{ min}$). Across hospital strata (Appendix~\ref{app:supplementary}), coupling is $2.5\times$ stronger in Acute Care hospitals ($+0.258$) than \cahs ($+0.103$) and steepest in Medium ($+0.284$) and High ($+0.287$) \edv tiers.
+
+\subsection{Multi-Era Hospital Trajectories, Disagreement, and Persistence (Direction D2)}
+\label{sec:res_d2}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig03_trajectory_typology.pdf}
+\caption{\captiona~Joint hospital-level changes from pre-pandemic baseline ($\ezero$: 2018--2019) to post-surge ($\etwo$: 2023--2024) across $N = 3{,}461$ classified hospitals, with dashed lines marking pre-registered thresholds ($\Delta_{20}^{\text{18b}} \ge +15\text{ min}$, $\Delta_{20}^{\text{22}} \ge +1.0\text{ pp}$; visual bounds clipped to $[-75, +115]\text{ min}$ and $[-5.5, +9.5]\text{ pp}$). \captionb~Trajectory shares across six threshold, standardized, balanced, and waiver-free baseline specifications, showing high structural stability.}
+\label{fig:trajectories}
+\end{figure}
+
+\input{tables/tab_trajectories}
+
+\para{One quarter of hospitals generate half of post-surge \lwbs visits.}
+Classifying all $3{,}461$ hospitals observed across $\ezero, \eone,$ and $\etwo$ (\figref{fig:trajectories} and \tabref{tab:trajectories}) directly supports Hypothesis~H3 while revealing stark asymmetry. Exactly \textbf{27.3\% ($n = 945$, 95\% CI: $25.9\%\text{--}28.8\%$)} fall into \textbf{Persistent Joint Deterioration (\pjd)}, averaging $+44.6\text{ min}$ slower \opb ($150.1 \to 194.7\text{ min}$) and $+2.21\text{ pp}$ higher \optwo ($1.32\% \to 3.53\%$). Within \pjd, $685$ hospitals ($19.8\%$ of all classified) suffered sustained joint deterioration in both $\eone$ and $\etwo$, while $260$ ($7.5\%$) were late-onset. Together, these $27.3\%$ of hospitals account for \textbf{50.2\% ($1.58\text{M}$ of $3.15\text{M}$)} of all estimated annual post-surge \lwbs visits nationwide.
+
+\para{Indicator disagreement outnumbers joint deterioration.}
+Over one-third of U.S.\ hospitals---\textbf{36.4\% ($n = 1{,}258$)}---exhibited indicator disagreement. \textbf{Disagreement: Throughput-Only} accounts for \textbf{27.9\% ($n = 965$, 95\% CI: $26.4\%\text{--}29.4\%$)}, averaging $+32.5\text{ min}$ slower \opb ($146.0 \to 178.5\text{ min}$) while \optwo edged \emph{down} by $-0.23\text{ pp}$ ($1.70\% \to 1.47\%$), directly explaining the national post-2022 decoupling in \figref{fig:national_trends}. By contrast, \lwbs-Only disagreement accounts for $8.5\%$ ($n = 293$; $+0.9\text{ min}$, $+1.40\text{ pp}$). Strict opposite-sign disagreement exhibits a 6.1-to-1 asymmetry: $165$ hospitals ($4.8\%$) experienced $\Delta_{20}^{\text{18b}} \ge +15\text{ min}$ alongside $\Delta_{20}^{\text{22}} \le -1.0\text{ pp}$, versus only $27$ ($0.8\%$) moving in the reverse strict direction. Meanwhile, \textbf{13.3\% ($n = 459$)} achieved \textbf{Surge \& Recovery} (returning from $166.2\text{ min}$ / $2.65\%$ at $\eone$ to $149.1\text{ min}$ / $1.26\%$ at $\etwo$; $128$ hospitals [$3.7\%$] recovered from strict joint surge), and \textbf{23.1\% ($n = 799$)} remained \textbf{Stable / Improved} ($-5.4\text{ min}$, $-0.53\text{ pp}$).
+
+\para{Threshold, missing-data, and persistence checks.}
+Across 11 sensitivity definitions (\figref{fig:trajectories}b and Appendix~\ref{app:supplementary}), primary shares remain closely aligned under standardized thresholds ($\ge +0.5\text{ SD}$: \pjd $27.6\%$, Throughput-Only $29.1\%$), relative thresholds ($\ge +10\%$ \opb: \pjd $27.3\%$), waiver-free $\ezero = \text{2017--18}$ (\pjd $27.6\%$), and single-year baselines ($28.0\%\text{--}28.6\%$), rising slightly to $31.6\%\text{--}31.7\%$ in balanced-only cohorts (which underrepresent stable rural \cahs). Accounting for all $389$ unclassified $\ezero$ hospitals ($10.1\%$ of $N_{\ezero} = 3{,}850$; $183$ exited \cms files, $206$ suppressed), Manski bounds pin \pjd strictly to $24.6\%\text{--}34.7\%$ and Throughput-Only to $25.1\%\text{--}35.2\%$. Markov rank persistence is high: $67.8\%$ of pre-pandemic worst-quintile \opb hospitals remain worst-quintile in $\etwo$ ($\rho = 0.852$), and $67.9\%$ of surge worst-quintile \optwo hospitals remain worst-quintile post-surge ($\rho = 0.806$; $58.4\%$ worst-decile retention, $5.8\times$ random).
+
+\subsection{Structural and Spatial Concentration (Direction D3)}
+\label{sec:res_d3}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig04_subgroup_concentration.pdf}
+\caption{Subgroup shares of Persistent Joint Deterioration (\pjd, circles with 95\% Wilson CIs) and Disagreement: Throughput-Only (triangles) stratified by \cms \edv, \textsc{USDA} \ruca 2020, ownership, hospital type, and U.S.\ Census region ($N = 3{,}461$). Dashed and dotted vertical lines mark national shares ($27.3\%$ and $27.9\%$). \pjd concentrates sharply in Acute Care hospitals, medium-to-very-high volume \eds, and the Northeast.}
+\label{fig:subgroup_forest}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig05_lorenz_and_states.pdf}
+\caption{\captiona~Lorenz concentration curves across $3{,}461$ hospitals comparing net excess \lwbs increase ($\max(0, \etwo - \ezero)$, Gini $= 0.788$, top $10\% = 61.4\%$), post-surge \lwbs visits ($\etwo$, Gini $= 0.646$), positive $\Delta\optwo$ (Gini $= 0.706$), and total \ed visits denominator (Gini $= 0.481$). \captionb~Top 10 and bottom 8 states ($n \ge 15$ hospitals) ranked by \pjd share with 95\% Wilson CIs; a $B = 2{,}000$ spatial permutation test across 48 states rejects uniform geographic spread ($F = 6.14$, $\eta^2 = 7.8\%$, $p = 0.0005$).}
+\label{fig:lorenz_states}
+\end{figure}
+
+\para{Extreme right-tail Lorenz concentration.}
+Testing Hypothesis~H2, \figref{fig:lorenz_states}a demonstrates that patient abandonment growth is heavily concentrated in a narrow subset of facilities. Net excess \lwbs visit growth ($\max(0, \etwo - \ezero)$, totaling $1.23\text{M}$ annual excess visits across deteriorating hospitals) reaches \textbf{Gini $= 0.788$ (95\% CI: $0.776\text{--}0.800$)}, with the top $10\%$ of hospitals accounting for \textbf{61.4\% ($59.0\%\text{--}63.6\%$)} and the top $20\%$ for \textbf{81.9\%}. Post-surge total \lwbs visits (Gini $= 0.646$, top $10\% = 46.8\%$) are far more concentrated than underlying \ed visit volume (Gini $= 0.481$, top $10\% = 32.3\%$).
+
+\para{Hospital scale and type dominate structural risk.}
+Univariate stratification (\figref{fig:subgroup_forest}) shows huge disparities: Acute Care hospitals experience \textbf{31.7\%} \pjd versus \textbf{10.0\%} among \cahs ($\text{RR} = 3.16$, $\chi^2 = 272.1$, $p = 1.1 \times 10^{-57}$); Medium ($36.0\%$), High ($32.1\%$), and Very High ($34.3\%$) \edv tiers exceed double the Low-volume rate ($15.5\%$, $\chi^2 = 311.7$, $p = 1.7 \times 10^{-59}$); and Urban Core ($31.5\%$) and Non-Profit ($30.4\%$) facilities exceed Isolated Rural ($10.7\%$) and Government/Public ($18.4\%$) facilities. Crucially, multivariable state-clustered logistic regressions (\tabref{tab:multivariable_or}) disentangle confounded covariates. Hospital type and volume remain dominant independent predictors of \pjd: Acute Care ($\text{aOR} = 3.18$, 95\% CI: $2.10\text{--}4.83$) and Medium-to-Very-High \edv ($\text{aOR} = 2.10\text{--}2.52$, all $p \le 0.0005$). Simultaneously, \emph{Throughput-Only Disagreement} rises monotonically with \edv ($\text{aOR} = 1.30 \to 1.52 \to 1.60$ in Very High \edv), whereas \emph{Surge \& Recovery} is half as likely in Very High \edv ($\text{aOR} = 0.52$, $p < 10^{-4}$). Once facility type and scale are controlled, \textbf{ownership becomes statistically null} (For-Profit $\text{aOR} = 0.80, p = 0.10$; Public $\text{aOR} = 0.79, p = 0.11$) and Urban Core attenuates to null ($\text{aOR} = 1.17, p = 0.62$), whereas Small Town (\ruca 7--9) retains elevated odds ($\text{aOR} = 1.89, p = 0.009$). Thus, univariate rural and public-hospital advantages largely reflect the concentration of low-volume \cahs in those strata.
+
+\input{tables/tab_multivariable_or}
+
+\para{Stark geographic clustering.}
+Across 48 states with $\ge 10$ hospitals, a $B = 2{,}000$ permutation test decisively rejects uniform geographic spread for \pjd ($F = 6.14$, $\eta^2 = 7.8\%$, $p = 0.0005$), $\Delta_{20}^{\text{18b}}$ ($F = 8.09$, $\eta^2 = 10.1\%$, $p = 0.0005$), and $\Delta_{20}^{\text{22}}$ ($F = 4.52$, $\eta^2 = 5.9\%$, $p = 0.0005$). By Census division, \textbf{New England} stands out at \textbf{54.6\% (46.4\%--62.5\%)} \pjd with only $3.5\%$ Surge \& Recovery (Northeast region $42.3\%$ vs.\ Midwest $28.3\%$, South $23.8\%$, West $22.4\%$). Among states with $n \ge 15$ hospitals (\figref{fig:lorenz_states}b), \textbf{Massachusetts ($67.9\%$, $n = 53$, $+46.4\text{ min}$, $+2.24\text{ pp}$)}, \textbf{Maine ($48.0\%$)}, \textbf{Maryland ($47.2\%$, $+39.2\text{ min}$)}, \textbf{Ohio ($44.6\%$)}, \textbf{Pennsylvania ($43.2\%$)}, \textbf{Connecticut ($42.3\%$)}, and \textbf{Illinois ($41.0\%$)} exhibit the sharpest deterioration, whereas \textbf{South Dakota ($3.9\%$)}, \textbf{Idaho ($4.0\%$)}, \textbf{Hawaii ($5.6\%$)}, \textbf{Nebraska ($8.2\%$)}, \textbf{Nevada ($9.4\%$)}, \textbf{Colorado ($10.0\%$)}, \textbf{Kansas ($11.6\%$)}, and \textbf{Florida ($12.3\%$, $n = 163$)} show minimal joint deterioration. In multivariable models (\tabref{tab:multivariable_or}), the South exhibits both lower adjusted odds of \pjd ($\text{aOR} = 0.64$, $p = 0.034$) and higher adjusted odds of Surge \& Recovery ($\text{aOR} = 1.61$, $p = 0.005$).
+
+\subsection{Alternative Explanations and Robustness Checks}
+\label{sec:res_robust}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig06_robustness_and_leadlag.pdf}
+\caption{\captiona~Within-hospital \twfe slopes ($\hat{\beta}$ pp \optwo per $+10\text{ min}$ \opb, 95\% hospital-clustered CIs) across 17 robustness specifications, including the min--max leave-one-state-out (\loso) range across 52 states/territories ($0.242\text{--}0.253$). \captionb~Simultaneous dynamic lead/lag \twfe entering $\opb(t-1)$, contemporaneous $\opb(t)$, and $\opb(t+1)$ jointly ($N = 27{,}253$): contemporaneous coupling ($+0.228$, $t = 15.64$) is $4.2\times$ larger than the lead ($+0.054$) and $14\times$ larger than the lag ($+0.016, p = 0.11$), validating calendar-year alignment.}
+\label{fig:robustness_leadlag}
+\end{figure}
+
+\input{tables/tab_alt_explanations}
+
+\para{Empirical evaluation of alternative explanations.}
+\Tabref{tab:alt_explanations} tests six substantive and statistical confounders:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+    \item \emph{\ed volume contraction paradox}: Contrary to pure arrival-overload narratives, hospitals whose annual \ed visit denominator \emph{decreased} by $>10\%$ ($n = 856$) suffered the \textbf{highest} \pjd share (\textbf{35.0\%}, $+26.7\text{ min}$, $+0.78\text{ pp}$), compared to $27.4\%$ in volume-stable hospitals and only \textbf{21.0\%} in hospitals whose volume \emph{increased} by $>10\%$ ($n = 1{,}084$). Hospitals downgraded to a lower \cms \edv tier ($n = 310$) showed \textbf{41.0\%} \pjd versus $25.8\%$ for unchanged tiers.
+    \item \emph{Psychiatric case-mix proxy}: Controlling directly for hospital-year psychiatric discharged throughput (\opc) across $3{,}926$ reporting hospitals shifts the \twfe \opb slope by less than $1\%$ ($0.2597 \to 0.2572\text{ pp}$ per $+10\text{ min}$).
+    \item \emph{Regression to the mean (\rtm) vs.\ true divergence}: For \opb, baseline-change correlation ($r = +0.085$) and Oldham's correlation with the two-era mean ($r = +0.387$, cross-hospital SD widening $41.3 \to 51.5\text{ min}$) prove initially slower \eds slowed further. For \optwo, negative baseline correlation ($r = -0.300$) indicates genuine partial \rtm (consistent with Throughput-Only Disagreement starting at higher baseline \optwo of $1.70\%$ vs.\ $1.32\%$ in \pjd and $\text{aOR} = 1.20$ in \tabref{tab:multivariable_or}), yet Oldham's correlation is strongly positive ($r = +0.317$, SD widening $1.51\% \to 2.02\%$), confirming genuine right-tail fan-out alongside partial baseline \rtm.
+    \item \emph{Selective reporting and attrition}: Hospitals waiving \cy 2019 \optwo ($n = 966$) were slightly smaller ($44.9\%$ vs.\ $37.9\%$ Low \edv) with slightly higher 2018 \optwo ($1.56\%$ vs.\ $1.44\%$). Among $\ezero$ hospitals missing by $\etwo$, suppressed reporters ($n = 206$) are predominantly small rural \cahs ($69.4\%$ \cah, median $4{,}926$ visits), whereas full \cms file exits ($n = 183$) were disproportionately for-profit ($27.9\%$ vs.\ $16.6\%$) with elevated pre-exit \optwo ($1.61\%$ vs.\ $1.46\%$) despite shorter \opb ($127.8\text{ min}$); Manski bounds explicitly bracket this attrition.
+    \item \emph{Front-end triage decoupling}: Because \optwo counts departures \emph{before} a qualified medical screening examination, provider-in-triage workflows can lower \optwo while downstream delays keep \opb high---consistent with the $27.9\%$ Throughput-Only group concentrating in Very High \edv hospitals ($\text{aOR} = 1.60$) with elevated baseline \optwo ($1.70\%$).
+\end{enumerate}
+
+\para{17-specification \twfe robustness battery and timing verification.}
+Across all 17 sensitivity checks (\figref{fig:robustness_leadlag}a), the positive within-hospital \opb--\optwo slope remains tightly bounded between $+0.227$ and $+0.273\text{ pp}$ per $+10\text{ min}$ across every broad and acute-care cohort ($p < 10^{-18}$): excluding small denominators ($+0.264$), excluding Low-volume \eds ($+0.267$), excluding Footnote~2 and Footnote~3 records ($+0.249$), winsorizing at 1st/99th ($+0.249, t = 36.6$) or 2.5th/97.5th percentiles ($+0.241, t = 39.3$), dropping \cy 2020 ($+0.257$), dropping 2019--2020 ($+0.258$), pre-\textsc{COVID} 2014--2018 only ($+0.257$), post-\textsc{COVID} 2021--2024 only ($+0.227, t = 9.10$), exact calendar years 2014--2023 dropping the 2024 $+1\text{Q}$ offset ($+0.252$), and restricting to $3{,}737$ hospitals with zero state, ownership, or hospital-type changes ($+0.243$). Omitting any single state or territory across all 52 \loso runs keeps the \twfe slope strictly within $0.2418\text{--}0.2528\text{ pp}$ per $+10\text{ min}$ and national \pjd share strictly within $26.67\%\text{--}28.05\%$. Finally, simultaneous dynamic lead/lag \twfe (\figref{fig:robustness_leadlag}b) confirms sharp contemporaneous identification: $\opb(t)$ ($+0.228$, $t = 15.64, p = 7.8 \times 10^{-55}$) is $4.2\times$ larger than $\opb(t+1)$ ($+0.054$) and $14\times$ larger than $\opb(t-1)$ ($+0.016, p = 0.11$).

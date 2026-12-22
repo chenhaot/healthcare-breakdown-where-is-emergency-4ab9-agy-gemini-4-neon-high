@@ -1,0 +1,6 @@
+trajectory_group,n_hospitals,share_pct,boot_ci95_lo,boot_ci95_hi,wilson_ci95_lo,wilson_ci95_hi,mean_op18b_e0,mean_op18b_e1,mean_op18b_e2,mean_d20_18b,mean_op22_e0,mean_op22_e1,mean_op22_e2,mean_d20_22,median_ed_visits_e2,total_lwbs_visits_e2
+Persistent Joint Deterioration,945,27.3,25.86,28.78,25.85,28.81,150.1,185.2,194.7,44.6,1.32,3.61,3.53,2.21,34948.0,1580562.0
+Disagreement: Throughput-Only,965,27.88,26.38,29.38,26.41,29.4,146.0,174.5,178.5,32.5,1.7,2.37,1.47,-0.23,33470.0,729081.0
+Disagreement: LWBS-Only,293,8.47,7.57,9.42,7.58,9.44,143.7,152.0,144.6,0.9,0.92,2.47,2.32,1.4,25780.0,287061.0
+Surge & Recovery,459,13.26,12.22,14.48,12.17,14.43,148.7,166.2,149.1,0.4,1.63,2.65,1.26,-0.37,25944.0,276627.0
+Stable / Improved,799,23.09,21.73,24.56,21.71,24.52,134.7,131.6,129.3,-5.4,1.44,1.18,0.91,-0.53,14054.0,272198.0

@@ -1,0 +1,7 @@
+panel,measure,n_obs,n_hospitals,total_variance,total_sd,r2_state_only,r2_hospital_only_between,r2_period_only,r2_twfe_joint,incremental_period_share,within_hospital_residual_share,ml_state_icc,ml_hospital_within_state_share,ml_hospital_total_icc,ml_period_fe_share,ml_within_residual_share
+unbalanced_paired_11yr,op18b,38587,4465,2200.192,46.906,0.1975,0.8053,0.0313,0.8506,0.0453,0.1494,0.3695,0.4601,0.8296,0.038,0.1324
+unbalanced_paired_11yr,op22,38587,4465,4.318,2.078,0.0827,0.4772,0.0274,0.5082,0.0311,0.4918,0.0956,0.2958,0.3914,0.0319,0.5766
+balanced_11yr,op18b,21571,1961,2059.252,45.379,0.1615,0.7662,0.0613,0.8275,0.0613,0.1725,0.1768,0.5787,0.7555,0.0597,0.1848
+balanced_11yr,op22,21571,1961,4.183,2.045,0.0806,0.4683,0.0501,0.5184,0.0501,0.4816,0.079,0.328,0.407,0.0513,0.5418
+balanced_9yr_noncovid,op18b,23292,2588,2169.264,46.575,0.1542,0.7561,0.0707,0.8268,0.0707,0.1732,0.18,0.5624,0.7424,0.0685,0.1891
+balanced_9yr_noncovid,op22,23292,2588,4.785,2.188,0.0643,0.4341,0.0397,0.4738,0.0397,0.5262,0.0649,0.2813,0.3462,0.0411,0.6127

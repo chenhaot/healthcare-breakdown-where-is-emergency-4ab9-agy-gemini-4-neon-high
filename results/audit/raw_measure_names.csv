@@ -1,0 +1,45 @@
+vintage_id,release_ym,measure_id,measure_name,start_dates,end_dates
+2019_10,2019-10,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,01/01/2018,12/31/2018
+2019_10,2019-10,OP_22,Left before being seen,01/01/2017,12/31/2017
+2019_10,2019-10,EDV,Emergency department volume,01/01/2017,12/31/2017
+2019_10,2019-10,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,01/01/2018,12/31/2018
+2019_10,2019-10,ED_1b,"Average (median) time patients spent in the emergency department, before they were admitted to the hospital as an inpatient A lower number of minutes is better",01/01/2018,12/31/2018
+2019_10,2019-10,ED_2b,"Average (median) time patients spent in the emergency department, after the doctor decided to admit them as an inpatient before leaving the emergency department for their inpatient room A lower number of minutes is better",01/01/2018,12/31/2018
+2021_10,2021-10,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,07/01/2020,12/31/2020
+2021_10,2021-10,OP_22,Left before being seen,01/01/2019,12/31/2019
+2021_10,2021-10,EDV,Emergency department volume,01/01/2019,12/31/2019
+2021_10,2021-10,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,07/01/2020,12/31/2020
+2023_11,2023-11,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,01/01/2022,12/31/2022
+2023_11,2023-11,OP_22,Left before being seen,01/01/2021,12/31/2021
+2023_11,2023-11,EDV,Emergency department volume,01/01/2021,12/31/2021
+2023_11,2023-11,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,01/01/2022,12/31/2022
+2024_07,2024-07,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,10/01/2022,09/30/2023
+2024_07,2024-07,OP_22,Left before being seen,01/01/2022,12/31/2022
+2024_07,2024-07,EDV,Emergency department volume,01/01/2022,12/31/2022
+2024_07,2024-07,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,10/01/2022,09/30/2023
+2024_10,2024-10,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,01/01/2023,12/31/2023
+2024_10,2024-10,OP_22,Left before being seen,01/01/2022,12/31/2022
+2024_10,2024-10,EDV,Emergency department volume,01/01/2022,12/31/2022
+2024_10,2024-10,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,01/01/2023,12/31/2023
+2025_07,2025-07,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,10/01/2023,09/30/2024
+2025_07,2025-07,OP_22,Left before being seen,01/01/2023,12/31/2023
+2025_07,2025-07,EDV,Emergency department volume,01/01/2023,12/31/2023
+2025_07,2025-07,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,10/01/2023,09/30/2024
+2026_02,2026-02,OP_18b,Average (median) time patients spent in the emergency department before leaving from the visit A lower number of minutes is better,04/01/2024,03/31/2025
+2026_02,2026-02,OP_22,Left before being seen,01/01/2024,12/31/2024
+2026_02,2026-02,EDV,Emergency department volume,01/01/2024,12/31/2024
+2026_02,2026-02,OP_18a,"Average (median) time all patients spent in the emergency department before leaving from the visit, including psychiatric/mental health patients and patients who were transferred to another facility. A lower number of minutes is better",04/01/2024,03/31/2025
+2026_02,2026-02,OP_18c,Average (median) time patients spent in the emergency department before leaving from the visit- Psychiatric/Mental Health Patients.  A lower number of minutes is better,04/01/2024,03/31/2025
+2026_02,2026-02,OP_18d,Average (median) time transfer patients spent in the emergency department before leaving from the visit. A lower number of minutes is better,04/01/2024,03/31/2025
+2026_08,2026-08,OP_18b,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",10/01/2024,09/30/2025
+2026_08,2026-08,OP_22,Left before being seen,01/01/2024,12/31/2024
+2026_08,2026-08,EDV,Emergency department volume,01/01/2024,12/31/2024
+2026_08,2026-08,OP_18a,"Average (median) time all patients spent in the emergency department before leaving from the visit, including psychiatric/mental health patients and patients who were transferred to another facility. A lower number of minutes is better",10/01/2024,09/30/2025
+2026_08,2026-08,OP_18c,Average (median) time psychiatric/mental health patients spent in the emergency department before leaving from the visit. A lower number of minutes is better,10/01/2024,09/30/2025
+2026_08,2026-08,OP_18d,Average (median) time patients spent in the emergency department before being transferred to another facility. A lower number of minutes is better,10/01/2024,09/30/2025
+2026_10_current,2026-10,OP_18b,"Average (median) time patients spent in the emergency department before leaving from the visit, excluding patients transferred to another facility or psychiatric care/mental health patients. A lower number of minutes is better",01/01/2025,12/31/2025
+2026_10_current,2026-10,OP_22,Left before being seen,01/01/2024,12/31/2024
+2026_10_current,2026-10,EDV,Emergency department volume,01/01/2024,12/31/2024
+2026_10_current,2026-10,OP_18a,"Average (median) time all patients spent in the emergency department before leaving from the visit, including psychiatric/mental health patients and patients who were transferred to another facility. A lower number of minutes is better",01/01/2025,12/31/2025
+2026_10_current,2026-10,OP_18c,Average (median) time psychiatric/mental health patients spent in the emergency department before leaving from the visit. A lower number of minutes is better,01/01/2025,12/31/2025
+2026_10_current,2026-10,OP_18d,Average (median) time patients spent in the emergency department before being transferred to another facility. A lower number of minutes is better,01/01/2025,12/31/2025

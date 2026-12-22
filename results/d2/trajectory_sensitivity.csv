@@ -1,0 +1,12 @@
+specification,n_classified,Persistent Joint Deterioration,Disagreement: Throughput-Only,Disagreement: LWBS-Only,Surge & Recovery,Stable / Improved
+Primary: >=+15m & >=+1.0pp (E0=2018-19),3461,27.3,27.88,8.47,13.26,23.09
+Stricter: >=+25m & >=+2.0pp,3461,10.72,27.8,3.44,12.54,45.51
+Relaxed: >=+10m & >=+0.5pp,3461,39.32,24.33,11.33,11.96,13.06
+Standardized: >=+0.5 SD (+13.7m & +0.94pp),3461,27.59,29.12,8.18,13.18,21.93
+Relative: >=+10% OP-18b & >=+1.0pp OP-22,3461,27.28,29.38,8.49,13.96,20.89
+Balanced 11-yr Cohort Only (Primary Thresh),1961,31.62,28.0,8.52,13.62,18.26
+Balanced 9-yr Non-COVID Cohort Only (Primary Thresh),2588,31.65,28.44,8.54,13.25,18.12
+Alt Baseline E0=2017-18 Waiver-Free (Primary Thresh),3398,27.6,29.96,6.92,12.3,23.22
+Alt Baseline E0=2018 Single-Year (Primary Thresh),3329,28.57,28.06,8.8,12.77,21.81
+Alt Baseline E0=2019 Single-Year (Primary Thresh),2675,27.96,25.2,10.47,13.35,23.03
+"Alt Post-Surge E2=2023 Only (Exact CY, no +1Q offset)",3414,31.72,24.78,10.46,10.6,22.44

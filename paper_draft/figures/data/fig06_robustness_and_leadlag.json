@@ -1,0 +1,244 @@
+{
+  "_source": [
+    "results/robustness/robustness_twfe_battery.csv",
+    "results/d1/lead_lag_twfe.csv"
+  ],
+  "robustness": [
+    {
+      "specification": "1. Primary Unbalanced Panel (11 non-overlapping periods, 2014-2024)",
+      "n_obs": 38587,
+      "n_hospitals": 4465,
+      "beta_per_10min": 0.2465,
+      "ci95_lo": 0.2274,
+      "ci95_hi": 0.2656,
+      "t_stat": 25.28,
+      "p_value": 9.291430246641893e-140,
+      "r2_within": 0.1242,
+      "short_label": "Primary Unbalanced (11-yr)"
+    },
+    {
+      "specification": "2. Strict 11-Year Balanced Panel (2014-2024)",
+      "n_obs": 21571,
+      "n_hospitals": 1961,
+      "beta_per_10min": 0.2674,
+      "ci95_lo": 0.2397,
+      "ci95_hi": 0.295,
+      "t_stat": 18.94,
+      "p_value": 2.976229756279674e-79,
+      "r2_within": 0.173,
+      "short_label": "Strict 11-yr Balanced"
+    },
+    {
+      "specification": "3. 9-Year Non-COVID-Waiver Balanced Panel (2014-18, 2021-24)",
+      "n_obs": 23292,
+      "n_hospitals": 2588,
+      "beta_per_10min": 0.2726,
+      "ci95_lo": 0.2474,
+      "ci95_hi": 0.2977,
+      "t_stat": 21.25,
+      "p_value": 3.5191283483972867e-99,
+      "r2_within": 0.1517,
+      "short_label": "9-yr Non-COVID Balanced"
+    },
+    {
+      "specification": "4. Exclude Small Denominators (OP-18b Sample>=100 & OP-22 Sample>=5,000)",
+      "n_obs": 34185,
+      "n_hospitals": 3804,
+      "beta_per_10min": 0.264,
+      "ci95_lo": 0.2442,
+      "ci95_hi": 0.2838,
+      "t_stat": 26.14,
+      "p_value": 5.72617516901045e-149,
+      "r2_within": 0.213,
+      "short_label": "Exclude Small Denominators"
+    },
+    {
+      "specification": "5. Exclude Low-Volume EDs (EDV != low)",
+      "n_obs": 23829,
+      "n_hospitals": 2357,
+      "beta_per_10min": 0.267,
+      "ci95_lo": 0.2431,
+      "ci95_hi": 0.2908,
+      "t_stat": 21.92,
+      "p_value": 2.2921597829900878e-105,
+      "r2_within": 0.1892,
+      "short_label": "Exclude Low-Volume EDs"
+    },
+    {
+      "specification": "6. Exclude Footnote-2 (Sample) & Footnote-3 (Shorter Period) Records",
+      "n_obs": 37860,
+      "n_hospitals": 4398,
+      "beta_per_10min": 0.2493,
+      "ci95_lo": 0.2298,
+      "ci95_hi": 0.2688,
+      "t_stat": 25.06,
+      "p_value": 2.259963326564546e-137,
+      "r2_within": 0.1258,
+      "short_label": "Exclude Footnote 2 & 3"
+    },
+    {
+      "specification": "7. Winsorised at 1st / 99th Percentiles (by year)",
+      "n_obs": 38587,
+      "n_hospitals": 4465,
+      "beta_per_10min": 0.2487,
+      "ci95_lo": 0.2354,
+      "ci95_hi": 0.262,
+      "t_stat": 36.6,
+      "p_value": 9.267345047467726e-288,
+      "r2_within": 0.2086,
+      "short_label": "Winsorised 1st / 99th"
+    },
+    {
+      "specification": "8. Winsorised at 2.5th / 97.5th Percentiles (by year)",
+      "n_obs": 38587,
+      "n_hospitals": 4465,
+      "beta_per_10min": 0.2408,
+      "ci95_lo": 0.2288,
+      "ci95_hi": 0.2528,
+      "t_stat": 39.29,
+      "p_value": 0.0,
+      "r2_within": 0.2128,
+      "short_label": "Winsorised 2.5th / 97.5th"
+    },
+    {
+      "specification": "9. Exclude CY 2020 Only (H2-2020 ECE series break)",
+      "n_obs": 35065,
+      "n_hospitals": 4463,
+      "beta_per_10min": 0.2572,
+      "ci95_lo": 0.2369,
+      "ci95_hi": 0.2775,
+      "t_stat": 24.84,
+      "p_value": 6.701920405989139e-135,
+      "r2_within": 0.1423,
+      "short_label": "Exclude CY 2020 (H2 break)"
+    },
+    {
+      "specification": "10. Exclude COVID-Disrupted Years (drop 2019 & 2020)",
+      "n_obs": 32186,
+      "n_hospitals": 4457,
+      "beta_per_10min": 0.2577,
+      "ci95_lo": 0.2368,
+      "ci95_hi": 0.2787,
+      "t_stat": 24.11,
+      "p_value": 3.736236258658229e-127,
+      "r2_within": 0.1405,
+      "short_label": "Exclude 2019 & 2020"
+    },
+    {
+      "specification": "11. Pre-COVID Era Only (CY 2014-2018)",
+      "n_obs": 17246,
+      "n_hospitals": 4007,
+      "beta_per_10min": 0.2568,
+      "ci95_lo": 0.2344,
+      "ci95_hi": 0.2791,
+      "t_stat": 22.49,
+      "p_value": 5.996093738933759e-110,
+      "r2_within": 0.1045,
+      "short_label": "Pre-COVID Only (2014\u201318)"
+    },
+    {
+      "specification": "12. Post-COVID Era Only (CY 2021-2024)",
+      "n_obs": 14940,
+      "n_hospitals": 4116,
+      "beta_per_10min": 0.2269,
+      "ci95_lo": 0.178,
+      "ci95_hi": 0.2758,
+      "t_stat": 9.1,
+      "p_value": 1.0943255424064494e-19,
+      "r2_within": 0.0443,
+      "short_label": "Post-COVID Only (2021\u201324)"
+    },
+    {
+      "specification": "13. Exact Calendar Years Only (drop 2024 +1Q OP-18b offset; CY 2014-2023)",
+      "n_obs": 34808,
+      "n_hospitals": 4388,
+      "beta_per_10min": 0.2523,
+      "ci95_lo": 0.2299,
+      "ci95_hi": 0.2747,
+      "t_stat": 22.07,
+      "p_value": 4.1546853132355004e-107,
+      "r2_within": 0.1289,
+      "short_label": "Exact CY Only (2014\u201323)"
+    },
+    {
+      "specification": "14. Stable Hospital Attributes Only (no state/ownership/type changes)",
+      "n_obs": 33078,
+      "n_hospitals": 3737,
+      "beta_per_10min": 0.2429,
+      "ci95_lo": 0.2225,
+      "ci95_hi": 0.2633,
+      "t_stat": 23.33,
+      "p_value": 2.634499985013417e-119,
+      "r2_within": 0.1216,
+      "short_label": "Stable Hospital Attributes"
+    },
+    {
+      "specification": "15. Acute Care Hospitals Only",
+      "n_obs": 31301,
+      "n_hospitals": 3224,
+      "beta_per_10min": 0.2581,
+      "ci95_lo": 0.2365,
+      "ci95_hi": 0.2797,
+      "t_stat": 23.41,
+      "p_value": 4.5103369148970685e-120,
+      "r2_within": 0.1308,
+      "short_label": "Acute Care Hospitals Only"
+    },
+    {
+      "specification": "16. Critical Access Hospitals Only",
+      "n_obs": 7286,
+      "n_hospitals": 1241,
+      "beta_per_10min": 0.1034,
+      "ci95_lo": 0.0802,
+      "ci95_hi": 0.1267,
+      "t_stat": 8.72,
+      "p_value": 3.531847349593474e-18,
+      "r2_within": 0.0502,
+      "short_label": "Critical Access Only"
+    },
+    {
+      "specification": "17. Leave-One-State-Out Range (across 52 states/territories)",
+      "n_obs": 38587,
+      "n_hospitals": 4465,
+      "beta_per_10min": 0.2465,
+      "ci95_lo": 0.2418,
+      "ci95_hi": 0.2528,
+      "t_stat": NaN,
+      "p_value": NaN,
+      "r2_within": NaN,
+      "short_label": "Leave-One-State-Out Range"
+    }
+  ],
+  "lead_lag": [
+    {
+      "term": "op18b_lag1",
+      "n_obs": 27253,
+      "n_hospitals": 4042,
+      "beta_per_10min": 0.0161,
+      "ci95_lo_per_10min": -0.0034,
+      "ci95_hi_per_10min": 0.0355,
+      "t_stat": 1.62,
+      "p_value": 0.10564919378710852
+    },
+    {
+      "term": "op18b",
+      "n_obs": 27253,
+      "n_hospitals": 4042,
+      "beta_per_10min": 0.2284,
+      "ci95_lo_per_10min": 0.1998,
+      "ci95_hi_per_10min": 0.257,
+      "t_stat": 15.64,
+      "p_value": 7.764013161361455e-55
+    },
+    {
+      "term": "op18b_lead1",
+      "n_obs": 27253,
+      "n_hospitals": 4042,
+      "beta_per_10min": 0.0544,
+      "ci95_lo_per_10min": 0.0353,
+      "ci95_hi_per_10min": 0.0736,
+      "t_stat": 5.58,
+      "p_value": 2.4439451021348456e-08
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{Multivariable state-clustered logistic regression odds ratios (aOR, 95\% CI) predicting trajectory membership across $N = 3{,}459$ hospitals with complete covariates. Reference categories: Critical Access Hospital, Low \edv ($<20\text{k}$ visits), Isolated Rural (\ruca 10), Voluntary Non-Profit, and Midwest region. Statistically significant associations ($p < 0.05$) are in \textbf{bold}.}
+\label{tab:multivariable_or}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\multirow{2}{*}{\textbf{Hospital / Community Covariate}} & \multicolumn{2}{c}{\textbf{Persistent Joint Det.\ (\pjd)}} & \multicolumn{2}{c}{\textbf{Disagree: Throughput-Only}} & \multicolumn{2}{c}{\textbf{Surge \& Recovery}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+& aOR (95\% CI) & $p$ & aOR (95\% CI) & $p$ & aOR (95\% CI) & $p$ \\
+\midrule
+Hospital Type: Acute Care (vs.\ \cah) & \textbf{3.18} {\scriptsize (2.10--4.83)} & $<10^{-7}$ & 1.06 {\scriptsize (0.77--1.46)} & 0.72 & 0.75 {\scriptsize (0.54--1.03)} & 0.076 \\
+\edv: Medium (20k--40k vs.\ Low) & \textbf{2.21} {\scriptsize (1.62--3.01)} & $<10^{-6}$ & \textbf{1.30} {\scriptsize (1.03--1.64)} & 0.028 & 0.82 {\scriptsize (0.61--1.10)} & 0.18 \\
+\edv: High (40k--60k vs.\ Low) & \textbf{2.10} {\scriptsize (1.38--3.19)} & 0.0005 & \textbf{1.52} {\scriptsize (1.11--2.08)} & 0.009 & 0.75 {\scriptsize (0.54--1.04)} & 0.080 \\
+\edv: Very High ($\ge 60\text{k}$ vs.\ Low) & \textbf{2.52} {\scriptsize (1.69--3.78)} & $<10^{-5}$ & \textbf{1.60} {\scriptsize (1.09--2.33)} & 0.016 & \textbf{0.52} {\scriptsize (0.38--0.71)} & $<10^{-4}$ \\
+\ruca: Small Town (7--9 vs.\ Rural 10) & \textbf{1.89} {\scriptsize (1.17--3.03)} & 0.009 & 0.73 {\scriptsize (0.51--1.03)} & 0.075 & 1.23 {\scriptsize (0.74--2.05)} & 0.42 \\
+\ruca: Micropolitan (4--6 vs.\ Rural 10) & 1.44 {\scriptsize (0.87--2.40)} & 0.16 & 0.90 {\scriptsize (0.62--1.32)} & 0.60 & 1.10 {\scriptsize (0.72--1.68)} & 0.65 \\
+\ruca: Urban Core (1--3 vs.\ Rural 10) & 1.17 {\scriptsize (0.63--2.16)} & 0.62 & 1.19 {\scriptsize (0.82--1.71)} & 0.36 & 1.23 {\scriptsize (0.77--1.95)} & 0.39 \\
+Ownership: For-Profit (vs.\ Non-Profit) & 0.80 {\scriptsize (0.61--1.05)} & 0.10 & 0.81 {\scriptsize (0.59--1.10)} & 0.18 & 1.00 {\scriptsize (0.73--1.38)} & 0.98 \\
+Ownership: Public / Gov.\ (vs.\ Non-Profit) & 0.79 {\scriptsize (0.59--1.06)} & 0.11 & 1.12 {\scriptsize (0.88--1.42)} & 0.37 & 1.02 {\scriptsize (0.77--1.35)} & 0.91 \\
+Region: South (vs.\ Midwest) & \textbf{0.64} {\scriptsize (0.43--0.97)} & 0.034 & 0.93 {\scriptsize (0.73--1.20)} & 0.59 & \textbf{1.61} {\scriptsize (1.15--2.24)} & 0.005 \\
+Region: West (vs.\ Midwest) & 0.64 {\scriptsize (0.41--1.01)} & 0.055 & 1.09 {\scriptsize (0.82--1.45)} & 0.55 & 1.08 {\scriptsize (0.73--1.60)} & 0.69 \\
+Region: Northeast (vs.\ Midwest) & 1.31 {\scriptsize (0.82--2.10)} & 0.26 & 1.06 {\scriptsize (0.74--1.50)} & 0.76 & 0.82 {\scriptsize (0.45--1.51)} & 0.53 \\
+Baseline $\ezero$ \opb (per $+10\text{ min}$) & 0.99 {\scriptsize (0.95--1.03)} & 0.61 & \textbf{0.93} {\scriptsize (0.90--0.96)} & $<10^{-5}$ & \textbf{1.06} {\scriptsize (1.03--1.09)} & $<10^{-4}$ \\
+Baseline $\ezero$ \optwo (per $+1\text{ pp}$) & \textbf{0.80} {\scriptsize (0.73--0.89)} & $<10^{-4}$ & \textbf{1.20} {\scriptsize (1.14--1.26)} & $<10^{-12}$ & 1.03 {\scriptsize (0.96--1.11)} & 0.43 \\
+\midrule
+Pseudo-$R^2$ & \multicolumn{2}{c}{0.0828} & \multicolumn{2}{c}{0.0203} & \multicolumn{2}{c}{0.0170} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

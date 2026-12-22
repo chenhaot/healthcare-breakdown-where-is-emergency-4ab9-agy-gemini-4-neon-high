@@ -1,0 +1,6 @@
+metric,n_hospitals,total_sum,gini,gini_ci95_lo,gini_ci95_hi,top1_pct_share,top5_pct_share,top10_pct_share,top10_ci95_lo,top10_ci95_hi,top20_pct_share
+Post-Surge Annual Estimated LWBS Visits (E2),3461,3145530.1,0.6457,0.6334,0.6589,10.74,31.32,46.76,44.99,48.67,66.0
+Post-Surge Annual Total ED Visits Denominator (E2),3461,135077860.0,0.4805,0.47,0.492,6.43,19.97,32.27,31.2,33.46,50.46
+"Excess LWBS Visits Increase (max(0, E2 - E0))",3461,1229384.9,0.7876,0.7755,0.7998,15.55,42.51,61.37,58.97,63.55,81.85
+"Positive OP-22 Deterioration (max(0, d20_22), pp)",3461,2757.5,0.7058,0.6898,0.7214,11.01,31.95,48.59,46.25,51.18,70.03
+"Positive OP-18b Deterioration (max(0, d20_18b), min)",3461,79792.5,0.5334,0.5226,0.5455,5.03,18.49,31.52,30.62,32.5,51.91

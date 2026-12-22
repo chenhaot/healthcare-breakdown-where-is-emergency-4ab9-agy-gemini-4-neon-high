@@ -1,0 +1,20 @@
+panel,model,x_var,weighted,n_obs,n_hospitals,beta_per_1min,se_hosp_cluster,se_state_cluster,beta_per_10min,ci95_lo_per_10min,ci95_hi_per_10min,beta_per_30min,t_stat,p_value,r2_within,r2_overall,dimension,subgroup
+unbalanced_paired_11yr,TWFE:edv_baseline=low,op18b,False,14758,2108,0.01532,0.00186,0.00204,0.1532,0.1166,0.1897,0.46,8.22,2.282963167086033e-16,0.026,0.2423,edv_baseline,low
+unbalanced_paired_11yr,TWFE:edv_baseline=medium,op18b,False,10001,1025,0.02844,0.0029,0.00302,0.2844,0.2276,0.3412,0.853,9.81,1.30258040818459e-22,0.1695,-0.2274,edv_baseline,medium
+unbalanced_paired_11yr,TWFE:edv_baseline=high,op18b,False,6522,638,0.02872,0.0016,0.00159,0.2872,0.2558,0.3186,0.862,17.91,6.43697048210642e-70,0.2529,-0.3533,edv_baseline,high
+unbalanced_paired_11yr,TWFE:edv_baseline=very high,op18b,False,7306,694,0.02347,0.00159,0.00192,0.2347,0.2036,0.2659,0.704,14.79,1.0256998554537273e-48,0.1765,0.3641,edv_baseline,very high
+unbalanced_paired_11yr,TWFE:ruca_tier=Urban Core (RUCA 1-3),op18b,False,22253,2258,0.02541,0.0011,0.0017,0.2541,0.2326,0.2756,0.762,23.15,5.047232180552802e-117,0.127,0.0522,ruca_tier,Urban Core (RUCA 1-3)
+unbalanced_paired_11yr,TWFE:ruca_tier=Micropolitan / Large Town (RUCA 4-6),op18b,False,7258,764,0.02651,0.00384,0.00365,0.2651,0.1899,0.3403,0.795,6.91,5.25101010574083e-12,0.1564,0.0353,ruca_tier,Micropolitan / Large Town (RUCA 4-6)
+unbalanced_paired_11yr,TWFE:ruca_tier=Small Town (RUCA 7-9),op18b,False,3546,485,0.01913,0.00228,0.00253,0.1913,0.1466,0.2359,0.574,8.39,7.541459349441635e-17,0.1069,0.3096,ruca_tier,Small Town (RUCA 7-9)
+unbalanced_paired_11yr,TWFE:ruca_tier=Isolated Rural (RUCA 10),op18b,False,5270,845,0.01203,0.00147,0.00265,0.1203,0.0914,0.1491,0.361,8.17,4.0128829525102054e-16,0.0396,0.2726,ruca_tier,Isolated Rural (RUCA 10)
+unbalanced_paired_11yr,TWFE:rucc_metro=Metro (RUCC 1-3),op18b,False,24675,2564,0.02538,0.00104,0.00162,0.2538,0.2334,0.2742,0.761,24.38,1.5507317615119584e-129,0.1252,0.0537,rucc_metro,Metro (RUCC 1-3)
+unbalanced_paired_11yr,TWFE:rucc_metro=Non-Metro (RUCC 4-9),op18b,False,13146,1731,0.02117,0.00192,0.00211,0.2117,0.1741,0.2493,0.635,11.03,3.7986994978545762e-28,0.1117,0.1606,rucc_metro,Non-Metro (RUCC 4-9)
+unbalanced_paired_11yr,TWFE:ownership_group=Voluntary Non-Profit,op18b,False,24583,2736,0.02626,0.00106,0.00162,0.2626,0.2419,0.2833,0.788,24.88,9.564094713695144e-135,0.1314,-0.1002,ownership_group,Voluntary Non-Profit
+unbalanced_paired_11yr,TWFE:ownership_group=Proprietary / For-Profit,op18b,False,6845,768,0.02426,0.00238,0.0031,0.2426,0.1959,0.2892,0.728,10.19,3.498131342123741e-24,0.1549,-0.0358,ownership_group,Proprietary / For-Profit
+unbalanced_paired_11yr,TWFE:ownership_group=Government / Public,op18b,False,7137,958,0.01888,0.00215,0.00208,0.1888,0.1467,0.2308,0.566,8.8,1.8227740507523278e-18,0.0773,0.4782,ownership_group,Government / Public
+unbalanced_paired_11yr,TWFE:hospital_type_group=Acute Care,op18b,False,31301,3224,0.02581,0.0011,0.00152,0.2581,0.2365,0.2797,0.774,23.41,4.5103369148970685e-120,0.1308,0.0553,hospital_type_group,Acute Care
+unbalanced_paired_11yr,TWFE:hospital_type_group=Critical Access,op18b,False,7286,1241,0.01034,0.00119,0.00196,0.1034,0.0802,0.1267,0.31,8.72,3.531847349593474e-18,0.0502,0.3421,hospital_type_group,Critical Access
+unbalanced_paired_11yr,TWFE:census_region=Northeast,op18b,False,5269,554,0.02469,0.00167,0.00318,0.2469,0.2142,0.2797,0.741,14.78,2.342187824796052e-48,0.2371,-0.0995,census_region,Northeast
+unbalanced_paired_11yr,TWFE:census_region=Midwest,op18b,False,11031,1327,0.02637,0.00154,0.00245,0.2637,0.2335,0.2938,0.791,17.13,8.462504346218287e-65,0.2027,-0.3643,census_region,Midwest
+unbalanced_paired_11yr,TWFE:census_region=South,op18b,False,15161,1724,0.02317,0.00179,0.00227,0.2317,0.1966,0.2668,0.695,12.93,5.348447432768336e-38,0.069,0.2768,census_region,South
+unbalanced_paired_11yr,TWFE:census_region=West,op18b,False,7113,853,0.02384,0.00193,0.00138,0.2384,0.2005,0.2763,0.715,12.33,1.5064661896342733e-34,0.166,0.1073,census_region,West
