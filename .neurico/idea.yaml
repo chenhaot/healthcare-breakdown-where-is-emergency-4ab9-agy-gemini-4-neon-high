@@ -1,0 +1,192 @@
+idea:
+  title: 'Healthcare breakdown: Where is emergency care losing patients?'
+  domain: data_science
+  hypothesis: 'In public, hospital-level CMS Outpatient Quality Reporting data, US
+    hospitals
+
+    whose emergency-department (ED) throughput worsens over time (a rising OP-18b
+
+    median time from ED arrival to ED departure for discharged patients) also show
+
+    a rising share of patients who leave without being seen (OP-22). This joint
+
+    deterioration is concentrated in identifiable, persistent groups of hospitals
+
+    and communities (for example by ED volume, rural/urban status, ownership,
+
+    region or state) rather than spread evenly, and a measurable share of
+
+    hospitals show recovery or disagreement between the two indicators (one
+
+    worsens while the other improves). The study is observational and
+
+    descriptive: it tests whether and where these public proxies co-move. It does
+
+    not test what causes them and cannot establish system-wide failure.
+
+    '
+  max_directions: 3
+  background:
+    description: "Working title: \"Where is emergency care losing patients?\"\nProject\
+      \ slug: healthcare-breakdown.\n\nMotivation: a common claim is that the US healthcare\
+      \ system is \"breaking\ndown\", with crowded EDs as a visible symptom. Public\
+      \ CMS hospital measures\ngive two hospital-level proxies that can be followed\
+      \ over many reporting\nyears:\n- OP-22, \"Left Without Being Seen\": the percentage\
+      \ of ED patients who\n  left before being evaluated by a qualified provider.\n\
+      - OP-18b, \"Median Time from ED Arrival to ED Departure for Discharged ED\n\
+      \  Patients\" (a reporting stratum of OP-18). This is a throughput /\n  length-of-ED-stay\
+      \ measure. It is NOT a wait time, and the report must\n  not call it one.\n\
+      The research question is whether worsening throughput coincides with\nmore patients\
+      \ leaving before being seen, which hospitals and communities\nshow persistent\
+      \ joint deterioration versus recovery, and where the two\nindicators disagree.\n\
+      \nDATA RULES (binding):\n- Use only public, aggregate, de-identified US data\
+      \ that can be\n  downloaded without an account, application, data use agreement\
+      \ or\n  payment. Primary source: CMS Provider Data Catalog \"Timely and\n  Effective\
+      \ Care - Hospital\" files, including the archived hospital data\n  snapshots\
+      \ (data.cms.gov/provider-data and its archived-data pages).\n  Optional context:\
+      \ CMS Hospital General Information (ownership, type,\n  emergency services),\
+      \ public rural/urban classifications (for example\n  USDA ERS RUCA or RUCC codes,\
+      \ HRSA FORHP rural definitions), and public\n  Census/ACS county or ZIP-level\
+      \ aggregates.\n- Do NOT use MIMIC, any PhysioNet credentialed data, data from\
+      \ Ziad\n  Obermeyer or similar restricted collaborations, patient-level records,\n\
+      \  claims microdata, HCUP, or any source requiring credentials, a DUA or\n \
+      \ payment. Do NOT scrape sites whose terms forbid it.\n- Do NOT call any paid\
+      \ external API (no LLM APIs, no paid data APIs).\n\nFEASIBILITY AUDIT (do this\
+      \ before any modelling, and report it):\n- For every archive vintage used, record\
+      \ the file name, download URL,\n  release date, and the ACTUAL measurement period\
+      \ stated in the file\n  (start and end dates), not the release date. CMS releases\
+      \ are often\n  rolling 4-quarter windows, so consecutive releases can overlap.\n\
+      \  Construct the analysis panel from non-overlapping measurement periods\n \
+      \ only, and document which vintages were dropped and why.\n- Verify whether\
+      \ OP-22 and OP-18b are present in each vintage, whether\n  either measure was\
+      \ paused, retired, renamed, re-specified or moved\n  between programs, and whether\
+      \ the COVID-19 reporting exception\n  (roughly Q1-Q2 2020) creates gaps. Treat\
+      \ a definition change as a\n  break in the series; do not splice across it without\
+      \ saying so.\n- Note that OP-18b is reported with a sample size and with ED-volume\n\
+      \  categories, and that OP-22 has its own denominator. Report\n  denominators\
+      \ (sample sizes / ED volume) wherever the files provide\n  them, and say when\
+      \ they do not.\n- Handle footnotes explicitly: suppressed values (\"Not Available\"\
+      ,\n  too few cases, data submitted but not reported, measure not\n  applicable).\
+      \ Keep a table of missingness by vintage, measure and\n  reason. Do not impute\
+      \ suppressed values silently.\n- Track site churn: hospitals that open, close,\
+      \ merge, change CCN,\n  or stop reporting. Report counts of entering and exiting\
+      \ hospitals per\n  period.\n\nANALYSIS EXPECTATIONS:\n- National and subgroup\
+      \ trends for each measure, with uncertainty\n  (bootstrap or cluster-robust\
+      \ intervals clustered by hospital).\n- Both a balanced panel (hospitals observed\
+      \ in all retained periods) and\n  the unbalanced panel, with results compared\
+      \ side by side, so selection\n  from churn and suppression is visible.\n- Decompose\
+      \ variation into between-hospital, within-hospital and\n  period components\
+      \ (for example a two-way fixed-effects or\n  mixed-effects decomposition). Estimate\
+      \ the within-hospital association\n  between changes in OP-18b and changes in\
+      \ OP-22.\n- Classify hospitals into trajectory groups (persistent joint\n  deterioration,\
+      \ recovery, stable, and indicator disagreement) with\n  pre-registered, documented\
+      \ thresholds, and test sensitivity to those\n  thresholds. Report how many hospitals\
+      \ fall in each group and how\n  that depends on missing data.\n- Describe where\
+      \ the groups concentrate (state/region, rural/urban, ED\n  volume category,\
+      \ ownership, hospital type) using only public context\n  variables, with counts\
+      \ and uncertainty, not maps alone.\n- Alternative explanations to discuss and,\
+      \ where possible, test:\n  changes in ED volume or case mix, changes in measure\
+      \ specification or\n  reporting, regression to the mean, selective reporting\
+      \ or suppression,\n  hospital closures and mergers, COVID-era disruption, triage\
+      \ or\n  registration practice changes that affect who is counted as \"left\n\
+      \  without being seen\".\n- Robustness: alternative period definitions, excluding\
+      \ small\n  denominators, winsorising extreme values, excluding COVID periods,\n\
+      \  restricting to hospitals with stable identifiers, and leave-one-state\n \
+      \ out.\n- If data are insufficient (for example OP-22 not comparable across\n\
+      \  enough periods), document exactly why, and still deliver a\n  reproducible\
+      \ partial analysis of what is comparable.\n\nINTERPRETATION LIMITS: these are\
+      \ facility-reported process proxies.\nDo not infer causality, patient harm,\
+      \ or system-wide failure from them.\nPhrase findings as associations among public\
+      \ indicators.\n\nCOMPUTE AND REPOSITORY HYGIENE:\n- CPU-only. Run heavier analysis\
+      \ as CPU-only Slurm batch jobs through the\n  configured compute backend; do\
+      \ not request GPUs.\n- The GitHub repository for this project is PUBLIC. Commit\
+      \ only\n  public-safe files: code, small derived tables, figures, the data\n\
+      \  manifest and the report. Keep raw downloads under a git-ignored\n  directory\
+      \ (for example datasets/ or data/raw/) and record their URLs\n  and checksums\
+      \ in the manifest so they can be re-downloaded. Never\n  commit credentials,\
+      \ tokens, .env files, absolute local machine paths,\n  Slurm or agent logs,\
+      \ or anything unrelated to this study.\n"
+    datasets:
+    - name: CMS Timely and Effective Care - Hospital (current and archived)
+      source: https://data.cms.gov/provider-data/topics/hospitals
+      description: Hospital-level OQR/IQR process measures including OP-18b and OP-22,
+        with scores, sample sizes and footnotes. Archived snapshots are listed at
+        https://data.cms.gov/provider-data/archived-data/hospitals.
+    - name: CMS Hospital General Information
+      source: https://data.cms.gov/provider-data/topics/hospitals
+      description: 'Optional context: hospital type, ownership, emergency services
+        flag, location (state, county, ZIP).'
+    - name: USDA ERS Rural-Urban Commuting Area / Continuum codes
+      source: https://www.ers.usda.gov/data-products/
+      description: Optional public rural/urban context by ZIP or county.
+  methodology:
+    approach: Observational panel study of public hospital-level CMS measures, with
+      a documented feasibility audit, non-overlapping period construction, balanced
+      and unbalanced panels, variance decomposition, trajectory classification and
+      robustness checks.
+    steps:
+    - Inventory archived CMS hospital releases and record actual measurement periods
+    - Audit OP-22 and OP-18b availability, definition changes, footnotes and denominators
+    - Build non-overlapping hospital-by-period panel and a site-churn table
+    - Describe national and subgroup trends with uncertainty
+    - Estimate within-hospital association between OP-18b and OP-22 changes
+    - Classify hospital trajectories and locate where groups concentrate
+    - Run robustness checks and assess alternative explanations
+    - Write report with explicit limitations
+    metrics:
+    - OP-22 percentage left without being seen
+    - OP-18b median minutes from ED arrival to departure (discharged patients)
+    - Within-hospital correlation / slope of changes
+    - Share of hospitals per trajectory group
+    - Missingness and suppression rates by period and measure
+  constraints:
+    compute: cpu_only
+    time_limit: 86400
+    budget: 0
+    dependencies:
+    - pandas
+    - numpy
+    - scipy
+    - statsmodels
+    - matplotlib
+    - pyarrow
+  expected_outputs:
+  - type: dataset
+    format: markdown
+    description: 'Data manifest: every source file with URL, vintage, release date,
+      actual measurement period, checksum, row counts, and inclusion or exclusion
+      reason.'
+  - type: code
+    format: python
+    description: Reproducible download, cleaning, panel construction and analysis
+      scripts.
+  - type: analysis
+    format: csv
+    description: 'Derived tables: missingness/suppression by vintage, site churn,
+      balanced vs unbalanced panel sizes, denominators, trajectory groups.'
+  - type: visualization
+    format: png
+    description: Trend, variance-decomposition, trajectory and robustness figures.
+  - type: report
+    format: markdown
+    description: Research report covering feasibility, methods, results with uncertainty,
+      alternative explanations, robustness and limitations.
+  evaluation_criteria:
+  - Every analysed period is a verified, non-overlapping CMS measurement period
+  - OP-18b is never described as a wait time
+  - Denominators, suppression and missingness are reported for each measure and period
+  - Balanced and unbalanced panel results are both reported and compared
+  - Uncertainty intervals accompany all headline estimates
+  - Within-hospital and period variation are separated from between-hospital variation
+  - Alternative explanations and robustness checks are documented
+  - No causal or system-wide-failure claims are made from the proxies
+  - Only public aggregate data are used, with no restricted or patient-level sources
+  - The public repository contains no credentials, local paths, logs or unrelated
+    material
+  metadata:
+    idea_id: healthcare_breakdown__where_is_20261222_044019_9f567eed
+    created_at: '2026-12-22T04:40:19.990177'
+    status: submitted
+    github_repo_name: healthcare-breakdown-where-is-emergency-4ab9-agy-gemini-4-neon-high
+    github_repo_url: https://github.com/chenhaot/healthcare-breakdown-where-is-emergency-4ab9-agy-gemini-4-neon-high
+    github_repo_private: false
